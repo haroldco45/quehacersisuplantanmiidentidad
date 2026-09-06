@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué hacer si suplantan mi identidad? · Biblioteca Legal Colombiana</title>
+<meta name="description" content="Guía práctica en Colombia: dónde denunciar la suplantación de identidad, los 5 pasos de la víctima, las penas del Código Penal y una calculadora de multas en SMMLV 2026.">
+<meta name="author" content="Vibras Positivas HM">
+<meta name="theme-color" content="#14261F">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Biblioteca Legal Colombiana">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="¿Qué hacer si suplantan mi identidad? · Guía legal Colombia">
+<meta property="og:description" content="Dónde denunciar, qué hacer en las primeras horas, qué penas arriesga quien suplanta y cuánto valen las multas con el SMMLV 2026.">
+<meta property="og:url" content="https://vibraspositivashm.com/apps/suplantacion-identidad/">
+<meta property="og:image" content="https://vibraspositivashm.com/apps/suplantacion-identidad/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Qué hacer si suplantan mi identidad? · Guía legal Colombia">
+<meta name="twitter:description" content="Dónde denunciar, qué hacer en las primeras horas, qué penas arriesga quien suplanta y cuánto valen las multas con el SMMLV 2026.">
+<meta name="twitter:image" content="https://vibraspositivashm.com/apps/suplantacion-identidad/og-image.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#E7EDE6;
+  --papel-2:#DBE4D9;
+  --hoja:#FFFFFF;
+  --tinta:#14261F;
+  --tinta-70:#4A5C53;
+  --tinta-40:#8A9A91;
+  --sello:#A5202B;
+  --azul:#1B4F8C;
+  --oro:#9A7420;
+  --linea:#C6D2C3;
+  --radio:3px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--papel);
+  background-image:
+    repeating-linear-gradient(90deg, rgba(20,38,31,.030) 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(0deg, rgba(20,38,31,.020) 0 1px, transparent 1px 7px);
+  color:var(--tinta);
+  font-family:'Source Sans 3',system-ui,sans-serif;
+  font-size:17px;line-height:1.55;
+  padding:0 0 90px;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+a{color:var(--azul)}
+
+/* Encabezado tipo carátula de expediente */
+header.caratula{
+  background:var(--tinta);
+  color:var(--papel);
+  padding:26px 0 22px;
+  border-bottom:5px solid var(--sello);
+}
+.exp{
+  font-size:12.5px;letter-spacing:.14em;color:#9FB6A9;
+  font-weight:600;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+}
+h1{
+  font-family:'Zilla Slab',Georgia,serif;
+  font-weight:700;font-size:clamp(28px,7.4vw,44px);
+  line-height:1.05;margin:10px 0 12px;letter-spacing:-.01em;
+}
+.bajada{color:#C6D6CB;font-size:16px;max-width:52ch}
+.vigencia{
+  margin-top:16px;display:inline-block;border:1px solid #3D5348;
+  padding:6px 11px;font-size:13.5px;color:#B7CCBF;border-radius:var(--radio)
+}
+
+/* Dato clave */
+.clave{
+  background:var(--hoja);border-left:6px solid var(--oro);
+  padding:16px 18px;margin:22px 0 4px;border-radius:0 var(--radio) var(--radio) 0;
+  box-shadow:0 1px 0 var(--linea);
+}
+.clave h2{font-family:'Zilla Slab',serif;font-size:19px;margin-bottom:4px}
+.clave p{color:var(--tinta-70);font-size:16px}
+
+/* Pestañas de carpeta */
+nav.tabs{
+  display:flex;gap:4px;margin:26px 0 0;overflow-x:auto;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;
+}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs button{
+  flex:0 0 auto;font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:600;
+  background:var(--papel-2);color:var(--tinta-70);border:1px solid var(--linea);
+  border-bottom:none;padding:11px 15px 10px;cursor:pointer;
+  border-radius:var(--radio) var(--radio) 0 0;white-space:nowrap;
+}
+nav.tabs button[aria-selected="true"]{
+  background:var(--hoja);color:var(--tinta);border-color:var(--linea);
+  box-shadow:inset 0 3px 0 var(--sello);
+}
+nav.tabs button:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline:2px solid var(--azul);outline-offset:2px
+}
+.hoja{
+  background:var(--hoja);border:1px solid var(--linea);
+  padding:24px 20px;border-radius:0 var(--radio) var(--radio) var(--radio);
+}
+h2.sec{font-family:'Zilla Slab',serif;font-size:23px;margin-bottom:6px;line-height:1.2}
+.sub{color:var(--tinta-70);font-size:15.5px;margin-bottom:20px;max-width:60ch}
+[hidden]{display:none !important}
+
+/* Pasos */
+.paso{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--linea)}
+.paso:first-of-type{border-top:none;padding-top:2px}
+.paso input{
+  appearance:none;flex:0 0 30px;height:30px;border:2px solid var(--tinta-40);
+  border-radius:50%;cursor:pointer;position:relative;margin-top:2px;background:var(--hoja)
+}
+.paso input:checked{background:var(--tinta);border-color:var(--tinta)}
+.paso input:checked::after{
+  content:"✓";position:absolute;inset:0;display:grid;place-items:center;
+  color:var(--papel);font-size:16px;font-weight:700
+}
+.paso label{cursor:pointer}
+.paso .n{font-size:12.5px;font-weight:700;color:var(--sello);letter-spacing:.08em}
+.paso .t{font-family:'Zilla Slab',serif;font-size:18px;font-weight:600;display:block;margin:1px 0 3px}
+.paso .d{color:var(--tinta-70);font-size:15.5px}
+.paso input:checked ~ label .t{color:var(--tinta-40);text-decoration:line-through}
+.barra{height:7px;background:var(--papel-2);border-radius:99px;overflow:hidden;margin:4px 0 18px}
+.barra i{display:block;height:100%;background:var(--sello);width:0;transition:width .35s ease}
+.avance{font-size:14px;color:var(--tinta-70);margin-bottom:6px}
+
+/* Entidades */
+.ent{border-top:1px solid var(--linea);padding:16px 0}
+.ent:first-of-type{border-top:none;padding-top:0}
+.ent h3{font-family:'Zilla Slab',serif;font-size:19px;color:var(--azul);margin-bottom:2px}
+.ent .cuando{color:var(--tinta-70);font-size:15.5px;margin-bottom:8px}
+.ent .canal{font-size:14.5px;color:var(--tinta-70)}
+.ent .canal b{color:var(--tinta)}
+
+/* Delitos */
+.delito{border:1px solid var(--linea);border-left:5px solid var(--sello);padding:14px 16px;margin-bottom:12px}
+.delito.leve{border-left-color:var(--oro)}
+.delito h3{font-family:'Zilla Slab',serif;font-size:18.5px;line-height:1.25}
+.art{font-size:13px;font-weight:700;color:var(--tinta-40);letter-spacing:.06em}
+.pena{font-weight:700;color:var(--sello);margin:6px 0 4px;font-size:16px}
+.delito.leve .pena{color:var(--oro)}
+.delito p{color:var(--tinta-70);font-size:15.5px}
+
+/* Calculadora */
+.calc label{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+input[type=number],input[type=text],input[type=date],textarea,select{
+  width:100%;font-family:inherit;font-size:16px;padding:11px 12px;
+  border:1px solid var(--tinta-40);border-radius:var(--radio);background:var(--hoja);color:var(--tinta)
+}
+textarea{min-height:96px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 18px}
+.chips button{
+  font:inherit;font-size:14px;font-weight:600;background:var(--papel-2);color:var(--tinta);
+  border:1px solid var(--linea);padding:7px 11px;border-radius:99px;cursor:pointer
+}
+.chips button:hover{background:var(--linea)}
+.resultado{background:var(--tinta);color:var(--papel);padding:20px;border-radius:var(--radio);text-align:center}
+.resultado .cifra{font-family:'Zilla Slab',serif;font-size:clamp(28px,8vw,40px);font-weight:700;line-height:1.1}
+.resultado .pie{font-size:14px;color:#A9C0B3;margin-top:6px}
+.campo{margin-bottom:16px}
+
+/* Denuncia */
+.aviso{background:var(--papel-2);border:1px dashed var(--tinta-40);padding:13px 15px;font-size:14.5px;color:var(--tinta-70);border-radius:var(--radio);margin-bottom:20px}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{
+  font:inherit;font-weight:700;font-size:15.5px;padding:13px 18px;border:none;
+  border-radius:var(--radio);cursor:pointer;background:var(--tinta);color:var(--papel);flex:1 1 auto
+}
+.btn.sec{background:var(--hoja);color:var(--tinta);border:1.5px solid var(--tinta)}
+.btn.wa{background:var(--azul);color:#fff}
+.btn:hover{opacity:.9}
+pre.salida{
+  background:var(--papel-2);border:1px solid var(--linea);padding:16px;
+  white-space:pre-wrap;word-wrap:break-word;font-family:'Source Sans 3',sans-serif;
+  font-size:15px;line-height:1.5;margin-top:18px;border-radius:var(--radio)
+}
+.switch{display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--tinta-70);margin-top:14px}
+.switch input{width:20px;height:20px;accent-color:var(--tinta)}
+
+footer{margin-top:34px;padding-top:20px;border-top:2px solid var(--tinta);font-size:14px;color:var(--tinta-70)}
+footer strong{color:var(--tinta);display:block;font-family:'Zilla Slab',serif;font-size:15.5px;margin-bottom:4px}
+.legalito{font-size:13px;color:var(--tinta-40);margin-top:12px;line-height:1.5}
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(140%);
+  background:var(--tinta);color:var(--papel);padding:12px 20px;border-radius:99px;
+  font-size:15px;font-weight:600;transition:transform .28s ease;z-index:50;box-shadow:0 6px 20px rgba(0,0,0,.25)
+}
+.toast.on{transform:translateX(-50%) translateY(0)}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
+@media (max-width:480px){.hoja{padding:20px 15px}}
+</style>
+</head>
+<body>
+
+<header class="caratula">
+  <div class="wrap">
+    <div class="exp"><span>BIBLIOTECA LEGAL COLOMBIANA</span><span id="expNo">EXPEDIENTE · SUPLANTACIÓN</span></div>
+    <h1>¿Qué hacer si suplantan mi identidad?</h1>
+    <p class="bajada">Dónde denunciar, qué hacer en las primeras horas y qué arriesga quien usa su nombre, su cédula o sus datos sin permiso.</p>
+    <div class="vigencia">Código Penal (Ley 599 de 2000) · SMMLV 2026: $1.750.905</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="clave">
+    <h2>Dato clave</h2>
+    <p>La suplantación por sí sola no da cárcel: el artículo 296 la sanciona con multa. La cárcel aparece cuando además hubo estafa, documento falso o fraude procesal.</p>
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="Secciones de la guía">
+    <button role="tab" id="t-pasos" aria-controls="p-pasos" aria-selected="true">Qué hacer</button>
+    <button role="tab" id="t-donde" aria-controls="p-donde" aria-selected="false">Dónde denunciar</button>
+    <button role="tab" id="t-penas" aria-controls="p-penas" aria-selected="false">Penas</button>
+    <button role="tab" id="t-calc" aria-controls="p-calc" aria-selected="false">Multas</button>
+    <button role="tab" id="t-den" aria-controls="p-den" aria-selected="false">Mi relato</button>
+  </nav>
+
+  <!-- PASOS -->
+  <section class="hoja" id="p-pasos" role="tabpanel" aria-labelledby="t-pasos">
+    <h2 class="sec">Cinco pasos, en orden</h2>
+    <p class="sub">Marque cada paso a medida que lo cumpla. El avance queda guardado en su teléfono.</p>
+    <p class="avance" id="avanceTxt">0 de 5 pasos cumplidos</p>
+    <div class="barra"><i id="barra"></i></div>
+
+    <div id="listaPasos"></div>
+  </section>
+
+  <!-- DONDE -->
+  <section class="hoja" id="p-donde" role="tabpanel" aria-labelledby="t-donde" hidden>
+    <h2 class="sec">A quién acudir según el caso</h2>
+    <p class="sub">Una suplantación puede tocar varias entidades al tiempo. Si duda, empiece por la Fiscalía.</p>
+
+    <div class="ent">
+      <h3>Fiscalía General de la Nación</h3>
+      <p class="cuando">Si la suplantación pudo constituir un delito: estafa, falsedad documental o fraude.</p>
+      <p class="canal">Canal: <b>ADenunciar</b> (denuncia virtual), URI o CAVIF · Línea 122</p>
+    </div>
+
+    <div class="ent">
+      <h3>Policía Nacional — CAI Virtual</h3>
+      <p class="cuando">Si ocurrió por internet, redes sociales, cuentas digitales o sistemas informáticos.</p>
+      <p class="canal">Canal: <b>caivirtual.policia.gov.co</b> · Línea 123</p>
+    </div>
+
+    <div class="ent">
+      <h3>Superintendencia de Industria y Comercio</h3>
+      <p class="cuando">Si usaron sus datos personales sin autorización. Antes debe reclamar ante la empresa responsable del tratamiento de sus datos.</p>
+      <p class="canal">Canal: <b>sic.gov.co</b> · Protección de Datos Personales (Ley 1581 de 2012)</p>
+    </div>
+
+    <div class="ent">
+      <h3>Registraduría Nacional del Estado Civil</h3>
+      <p class="cuando">Si el caso está relacionado con su cédula, su identificación o una falsa identidad.</p>
+      <p class="canal">Canal: <b>registraduria.gov.co</b> · Sedes y CAE</p>
+    </div>
+
+    <div class="ent">
+      <h3>Centrales de riesgo y su banco</h3>
+      <p class="cuando">Si abrieron créditos o productos a su nombre: pida bloqueo, radique la objeción y anexe la denuncia.</p>
+      <p class="canal">Canal: <b>Datacrédito · TransUnion</b> · Defensor del Consumidor Financiero</p>
+    </div>
+  </section>
+
+  <!-- PENAS -->
+  <section class="hoja" id="p-penas" role="tabpanel" aria-labelledby="t-penas" hidden>
+    <h2 class="sec">Qué arriesga quien suplanta</h2>
+    <p class="sub">Penas del Código Penal colombiano, con el aumento del artículo 14 de la Ley 890 de 2004.</p>
+
+    <div class="delito leve">
+      <p class="art">ARTÍCULO 296</p>
+      <h3>Falsedad personal</h3>
+      <p class="pena">Solo multa · sin prisión</p>
+      <p>Sustituir o suplantar a una persona, o atribuirse un nombre, edad, estado civil o calidad con efectos jurídicos. Aplica siempre que la conducta no constituya otro delito.</p>
+    </div>
+
+    <div class="delito">
+      <p class="art">ARTÍCULO 287</p>
+      <h3>Falsedad material en documento público</h3>
+      <p class="pena">4 a 9 años de prisión</p>
+      <p>Falsificar un documento público que pueda servir de prueba. La pena sube si quien lo hace es servidor público.</p>
+    </div>
+
+    <div class="delito">
+      <p class="art">ARTÍCULO 291</p>
+      <h3>Uso de documento público falso</h3>
+      <p class="pena">4 a 12 años de prisión</p>
+      <p>Usar el documento falso, aunque no se haya falsificado. Presentar una cédula ajena o adulterada entra aquí.</p>
+    </div>
+
+    <div class="delito">
+      <p class="art">ARTÍCULO 246</p>
+      <h3>Estafa</h3>
+      <p class="pena">32 a 144 meses de prisión + multa hasta 1.500 SMMLV</p>
+      <p>Obtener provecho ilícito induciendo a alguien en error. Es el delito más frecuente cuando la suplantación buscaba dinero, créditos o compras.</p>
+    </div>
+
+    <div class="delito">
+      <p class="art">ARTÍCULO 453</p>
+      <h3>Fraude procesal</h3>
+      <p class="pena">6 a 12 años de prisión + multa</p>
+      <p>Inducir en error a un servidor público para obtener una sentencia, resolución o acto administrativo contrario a la ley.</p>
+    </div>
+
+    <div class="delito">
+      <p class="art">ARTÍCULOS 269A a 269J · LEY 1273 DE 2009</p>
+      <h3>Delitos informáticos</h3>
+      <p class="pena">48 a 96 meses de prisión + multa 100 a 1.000 SMMLV</p>
+      <p>Violación de datos personales, suplantación de sitios web para capturar datos y acceso abusivo a un sistema informático.</p>
+    </div>
+
+    <p class="sub" style="margin:16px 0 0">Las multas del Código Penal se liquidan en salarios mínimos, así que su valor sube cada año con el SMMLV. En escenarios acumulados pueden acercarse a los $3.500 millones.</p>
+  </section>
+
+  <!-- CALCULADORA -->
+  <section class="hoja" id="p-calc" role="tabpanel" aria-labelledby="t-calc" hidden>
+    <h2 class="sec">Cuánto vale una multa hoy</h2>
+    <p class="sub">Las multas penales se fijan en salarios mínimos mensuales legales vigentes. Convierta ese número a pesos de 2026.</p>
+
+    <div class="calc">
+      <div class="campo">
+        <label for="smmlv">Número de SMMLV</label>
+        <input type="number" id="smmlv" value="1500" min="0" step="1" inputmode="numeric">
+      </div>
+      <div class="chips">
+        <button data-v="100">100 · mínimo Ley 1273</button>
+        <button data-v="200">200 · mínimo fraude procesal</button>
+        <button data-v="1000">1.000 · tope Ley 1273</button>
+        <button data-v="1500">1.500 · tope estafa</button>
+        <button data-v="2000">2.000</button>
+      </div>
+      <div class="resultado">
+        <div class="cifra" id="cifra">$2.626.357.500</div>
+        <div class="pie" id="pieCalc">1.500 SMMLV × $1.750.905</div>
+      </div>
+      <p class="sub" style="margin:18px 0 0">Valor del SMMLV 2026 fijado por el Decreto 1469 de 2025. La cifra exacta la determina el juez según la gravedad de la conducta y los ingresos del condenado.</p>
+    </div>
+  </section>
+
+  <!-- DENUNCIA -->
+  <section class="hoja" id="p-den" role="tabpanel" aria-labelledby="t-den" hidden>
+    <h2 class="sec">Arme su relato de los hechos</h2>
+    <p class="sub">Un relato ordenado agiliza la denuncia. Complete los campos y copie el texto para pegarlo en ADenunciar, el CAI Virtual o su reclamación ante la empresa.</p>
+
+    <div class="aviso">Tratamiento de datos: todo lo que escriba aquí se guarda únicamente en este dispositivo y no se envía a ningún servidor. Puede borrarlo cuando quiera con el botón «Borrar datos». Ley 1581 de 2012.</div>
+
+    <div class="campo">
+      <label for="fNombre">Nombre completo</label>
+      <input type="text" id="fNombre" placeholder="Como aparece en su documento" autocomplete="off">
+    </div>
+    <div class="campo">
+      <label for="fDoc">Documento de identidad</label>
+      <input type="text" id="fDoc" placeholder="C.C. 00.000.000" autocomplete="off">
+    </div>
+    <div class="campo">
+      <label for="fFecha">Fecha en que se enteró</label>
+      <input type="date" id="fFecha">
+    </div>
+    <div class="campo">
+      <label for="fCanal">Cómo ocurrió</label>
+      <select id="fCanal">
+        <option>Redes sociales o cuenta digital</option>
+        <option>WhatsApp o mensajería</option>
+        <option>Crédito o producto financiero a mi nombre</option>
+        <option>Uso de mi cédula o documento físico</option>
+        <option>Trámite ante una entidad pública</option>
+        <option>Compras o pedidos a mi nombre</option>
+        <option>Otro</option>
+      </select>
+    </div>
+    <div class="campo">
+      <label for="fHechos">Qué pasó</label>
+      <textarea id="fHechos" placeholder="Describa en orden: qué ocurrió, quién le avisó, qué pruebas tiene y qué perjuicio le causó."></textarea>
+    </div>
+    <div class="campo">
+      <label for="fPruebas">Pruebas que conserva</label>
+      <input type="text" id="fPruebas" placeholder="Capturas, correos, extractos, mensajes" autocomplete="off">
+    </div>
+
+    <label class="switch"><input type="checkbox" id="mask" checked> Ocultar mi documento en el texto generado</label>
+
+    <div class="acciones">
+      <button class="btn" id="btnGen">Generar relato</button>
+      <button class="btn wa" id="btnWa">Enviar por WhatsApp</button>
+      <button class="btn sec" id="btnClear">Borrar datos</button>
+    </div>
+
+    <pre class="salida" id="salida" hidden></pre>
+  </section>
+
+  <footer>
+    <strong>Desarrollada por Vibras Positivas HM — Derechos de Autor Reservados</strong>
+    Biblioteca Legal Colombiana · Volumen: Suplantación de identidad
+    <p class="legalito">Contenido informativo con fines educativos. No sustituye la asesoría de un abogado ni constituye consulta jurídica. Verifique siempre la norma vigente y los canales oficiales de cada entidad. Última actualización: septiembre de 2026 (hora de Colombia, UTC-5).</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+var SMMLV = 1750905;
+var KEY = "vphm_suplantacion_v1";
+
+/* ---------- Pasos ---------- */
+var PASOS = [
+  {t:"Guarde las pruebas", d:"Capturas de pantalla, mensajes, correos, comprobantes y URL. Anote fecha y hora de cada una."},
+  {t:"Avise a la entidad o empresa afectada", d:"Banco, operador, plataforma o comercio. Pida el número de radicado del reporte."},
+  {t:"Bloquee productos y movimientos", d:"Si hay cuentas bancarias de por medio, solicite el bloqueo de productos y de los movimientos no autorizados."},
+  {t:"Cambie contraseñas y active doble factor", d:"Empiece por el correo principal, luego banca y redes. Cierre sesiones abiertas en otros dispositivos."},
+  {t:"Presente la denuncia y guarde la constancia", d:"Conserve el número de noticia criminal o de radicado: lo necesitará para objetar créditos y reportes."}
+];
+
+var lista = document.getElementById("listaPasos");
+var estado = cargar().pasos || [false,false,false,false,false];
+
+PASOS.forEach(function(p,i){
+  var div = document.createElement("div");
+  div.className = "paso";
+  var id = "paso"+i;
+  div.innerHTML =
+    '<input type="checkbox" id="'+id+'" '+(estado[i]?"checked":"")+'>'+
+    '<label for="'+id+'"><span class="n">PASO '+(i+1)+'</span>'+
+    '<span class="t">'+p.t+'</span><span class="d">'+p.d+'</span></label>';
+  lista.appendChild(div);
+  div.querySelector("input").addEventListener("change", function(e){
+    estado[i] = e.target.checked;
+    guardar({pasos:estado});
+    pintarAvance();
+  });
+});
+
+function pintarAvance(){
+  var n = estado.filter(Boolean).length;
+  document.getElementById("barra").style.width = (n/PASOS.length*100)+"%";
+  document.getElementById("avanceTxt").textContent =
+    n === PASOS.length ? "Los 5 pasos están cumplidos" : n+" de 5 pasos cumplidos";
+}
+pintarAvance();
+
+/* ---------- Pestañas ---------- */
+var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+tabs.forEach(function(tab){
+  tab.addEventListener("click", function(){
+    tabs.forEach(function(t){
+      var panel = document.getElementById(t.getAttribute("aria-controls"));
+      var activo = (t === tab);
+      t.setAttribute("aria-selected", activo ? "true" : "false");
+      panel.hidden = !activo;
+    });
+    window.scrollTo({top: document.querySelector("nav.tabs").offsetTop - 8, behavior:"smooth"});
+  });
+});
+
+/* ---------- Calculadora ---------- */
+var inp = document.getElementById("smmlv");
+function pesos(n){
+  return "$" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+}
+function calcular(){
+  var n = parseFloat(inp.value);
+  if (isNaN(n) || n < 0) n = 0;
+  document.getElementById("cifra").textContent = pesos(n * SMMLV);
+  document.getElementById("pieCalc").textContent =
+    n.toLocaleString("es-CO") + " SMMLV × " + pesos(SMMLV);
+}
+inp.addEventListener("input", calcular);
+Array.prototype.forEach.call(document.querySelectorAll(".chips button"), function(b){
+  b.addEventListener("click", function(){ inp.value = b.dataset.v; calcular(); });
+});
+calcular();
+
+/* ---------- Relato ---------- */
+var campos = ["fNombre","fDoc","fFecha","fCanal","fHechos","fPruebas"];
+var d = cargar();
+campos.forEach(function(id){
+  var el = document.getElementById(id);
+  if (d[id]) el.value = d[id];
+  el.addEventListener("input", persistir);
+  el.addEventListener("change", persistir);
+});
+function persistir(){
+  var obj = {};
+  campos.forEach(function(id){ obj[id] = document.getElementById(id).value; });
+  guardar(obj);
+}
+
+function enmascarar(doc){
+  if (!doc) return "";
+  var visible = doc.slice(-3);
+  return doc.slice(0, Math.max(0, doc.length - 3)).replace(/\d/g, "•") + visible;
+}
+
+function armarTexto(){
+  var v = {};
+  campos.forEach(function(id){ v[id] = document.getElementById(id).value.trim(); });
+  var doc = document.getElementById("mask").checked ? enmascarar(v.fDoc) : v.fDoc;
+  var fecha = v.fFecha ? new Date(v.fFecha + "T12:00:00").toLocaleDateString("es-CO",{day:"numeric",month:"long",year:"numeric"}) : "(fecha por indicar)";
+
+  return "RELATO DE LOS HECHOS — SUPLANTACIÓN DE IDENTIDAD\n" +
+  "----------------------------------------------\n" +
+  "Denunciante: " + (v.fNombre || "(nombre por indicar)") + "\n" +
+  "Documento: " + (doc || "(documento por indicar)") + "\n" +
+  "Fecha en que se enteró: " + fecha + "\n" +
+  "Medio en que ocurrió: " + v.fCanal + "\n\n" +
+  "HECHOS\n" + (v.fHechos || "(describa los hechos en orden cronológico)") + "\n\n" +
+  "PRUEBAS QUE APORTO\n" + (v.fPruebas || "(indique capturas, correos, extractos u otros soportes)") + "\n\n" +
+  "SOLICITO\n" +
+  "Que se investigue el uso no autorizado de mi identidad y se determine si los hechos constituyen falsedad personal (art. 296 C.P.), falsedad o uso de documento público falso (arts. 287 y 291 C.P.), estafa (art. 246 C.P.), fraude procesal (art. 453 C.P.) o delitos informáticos (Ley 1273 de 2009).\n\n" +
+  "Documento preparado con la Biblioteca Legal Colombiana — Vibras Positivas HM.";
+}
+
+document.getElementById("btnGen").addEventListener("click", function(){
+  var s = document.getElementById("salida");
+  s.textContent = armarTexto();
+  s.hidden = false;
+  copiar(s.textContent);
+});
+document.getElementById("btnWa").addEventListener("click", function(){
+  window.open("https://wa.me/?text=" + encodeURIComponent(armarTexto()), "_blank");
+});
+document.getElementById("btnClear").addEventListener("click", function(){
+  if (!confirm("Se borrarán sus datos y el avance de los pasos en este dispositivo. ¿Continuar?")) return;
+  try { localStorage.removeItem(KEY); } catch(e){}
+  campos.forEach(function(id){ document.getElementById(id).value = ""; });
+  document.getElementById("fCanal").selectedIndex = 0;
+  document.getElementById("salida").hidden = true;
+  estado = [false,false,false,false,false];
+  Array.prototype.forEach.call(document.querySelectorAll(".paso input"), function(c){ c.checked = false; });
+  pintarAvance();
+  toast("Datos borrados");
+});
+
+function copiar(txt){
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt).then(function(){ toast("Relato copiado"); },
+      function(){ toast("Relato generado"); });
+  } else { toast("Relato generado"); }
+}
+
+/* ---------- Utilidades ---------- */
+function cargar(){
+  try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; }
+}
+function guardar(obj){
+  try {
+    var actual = cargar();
+    for (var k in obj) actual[k] = obj[k];
+    localStorage.setItem(KEY, JSON.stringify(actual));
+  } catch(e){}
+}
+var tRef;
+function toast(msg){
+  var el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("on");
+  clearTimeout(tRef);
+  tRef = setTimeout(function(){ el.classList.remove("on"); }, 2400);
+}
+})();
+</script>
+</body>
+</html>
