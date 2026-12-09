@@ -1,9 +1,410 @@
 {
- "actualizado": "2026-12-09T11:10:00.000Z",
+ "actualizado": "2026-12-09T11:08:12.796Z",
  "items": [
-  {"titulo": "Nueva ley protegerá a víctimas de fraude: así deberán actuar los bancos y DataCrédito", "url": "https://www.noticiasrcn.com/economia/nueva-ley-protege-victimas-fraude-bancos-datacredito-1043500", "fuente": "Noticias RCN", "fecha": "2026-07-24T12:48:00.000Z", "imagen": ""},
-  {"titulo": "Nueva ley obliga a bancos a suspender cobros y borrar reportes en DataCrédito", "url": "https://www.elpais.com.co/economia/nueva-ley-obliga-a-bancos-a-suspender-cobros-y-borrar-reportes-en-datacredito-2228.html", "fuente": "El País Cali", "fecha": "2026-07-22T19:26:00.000Z", "imagen": ""},
-  {"titulo": "Nueva ley frena los reportes en Datacrédito por suplantación de identidad: así funciona", "url": "https://www.vanguardia.com/colombia/2026/05/26/nueva-ley-frena-los-reportes-en-datacredito-por-suplantacion-de-identidad-asi-funciona/", "fuente": "Vanguardia", "fecha": "2026-05-26T15:13:00.000Z", "imagen": ""},
-  {"titulo": "Corte pone freno a reportes negativos en centrales de riesgo por suplantación (sentencia C-413 de 2025)", "url": "https://www.valoraanalitik.com/?p=518765", "fuente": "Valora Analitik", "fecha": "2025-10-22T12:00:00.000Z", "imagen": ""}
+  {
+   "titulo": "TECH5 alerta por robo de identidad y créditos exprés en diciembre",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV2ZOZl9PamJYaUNjcENzcl9HeFBaaFhTZ0hLUG1xbmIzZmVjOTNlbmpraU80dks3anpWYXJCWFZVNWZhWW5VNDF2U1FRbjlEVDlRaXJ4a3dKVHpOTnVPNURtdDBOd0dLemIyREFrV1paMWxzWW1xWFVmYzF0MURib2liWEx5ZWJnNjhqdGRYOWJ3WkttYTA4RHdR?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Indice Corporativo",
+   "fecha": "2026-12-07T17:23:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Aguinaldo y compras elevan riesgo de suplantación: TECH5",
+   "url": "https://indicecorporativo.com/2026/12/aguinaldo-y-compras-elevan-riesgo-de-suplantacion-tech5/",
+   "fuente": "Indice Corporativo",
+   "fecha": "2026-12-07T01:52:00.000Z",
+   "imagen": "https://indicecorporativo.com/wp-content/uploads/2026/12/Indice_Corporativo_2026_Tech5.jpg"
+  },
+  {
+   "titulo": "Nueva ley protege a víctimas de fraude: entidades deberán probar que no hubo suplantación",
+   "url": "https://www.alerta.com.co/bolsillo/victimas-de-fraude-con-tarjeta-no-pagarian-tras-denunciar-el-caso-256039",
+   "fuente": "alerta",
+   "fecha": "2026-12-04T14:19:00.000Z",
+   "imagen": "https://i.alerta.com.co/media/news-images/2026/12/04/224647/victimas-suplantacion-no-pagaran-deuda-tarjeta-credito-ley-2573jpg-1200x675.jpg?w=1280"
+  },
+  {
+   "titulo": "Sector financiero y telco: los retos de la nueva ley de protección de identidad en Colombia",
+   "url": "https://mobiletime.la/noticias/04/12/2026/ley-de-proteccion-de-identidad-en-colombia/",
+   "fuente": "mobiletime",
+   "fecha": "2026-12-04T08:35:00.000Z",
+   "imagen": "https://mobiletime.la/wp-content/uploads/2026/01/pilot-redesocial1RDZ.jpg"
+  },
+  {
+   "titulo": "Diputado Araya denuncia suplantación y deuda en Fashion’s Park",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM0tqdVFuYXpyQ1h6RHNsYkJoWUtKSUhpWEY5M184UjVneTRzRVRKZ0NYQ1p2V08wRjlqT3N3UXV1Q2tSNGx6ZFE3MnlRMWR5SmJqUXBYaWcydExmWHdxZlNLRjF0VjR0ei1HWGNqb2FuUDB1b2JLUWZvSC1VX1VNUGp1ZUkwOENoM3BIcWFoeHpqS3VEcEJkamFHOXl5VDA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Reporte Diario",
+   "fecha": "2026-12-02T23:50:54.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "\"Aparezco con una deuda de más de $200 mil\": Diputado Cristián Araya denuncia que suplantaron su identidad y obtuvieron tarjeta de crédito en Fashion’s Park",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZkdmTHJ4cGg5REJJTGhGZjRwMzlseFFCSmJtY0RBUWpkREtMdUNJcjJTaWdZcEpzdUl5cjVjS1hyVW9IS1pCbWUteVg3N0lEUHdOTnFENWRVTWRlb2cybUZoMDJsXzZURFBfbnpSaEw4WWE2czdCUjZyVHRhZ2tfYjBnOUNCNFhqMTlQcDIxQnRjTmRRNTZBQ3ZqMW1XS3ZuTC1USDR4NTdsRGZKNzBjM0pfc21DdlR6X3AydFhGaHRzTVJ4dkFVck9LU3hTUGdlMExEMmNlVHpfQVlDd3ljaFhhU2lRMDJXcDBKS2phM3hIemhJOTlZTDQ3OE91VXBkbHFfY24tdEVsVlprNmlhWlVaNE1TZW8?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "The Clinic",
+   "fecha": "2026-12-02T21:14:27.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Cae presunta red de suplantación de Soat y Pico y Placa Solidario que estafó a casi 300 personas",
+   "url": "https://www.semana.com/nacion/bogota/articulo/cae-presunta-red-de-suplantacion-de-soat-y-pico-y-placa-solidario-que-estafo-a-casi-300-personas/202648/",
+   "fuente": "Semana",
+   "fecha": "2026-11-29T07:52:00.000Z",
+   "imagen": "https://www.semana.com/resizer/v2/SM4KOPI34BD7PGDURIJVOHHTDE.jpg?auth=aeae51160ef18e78f9f15e42bc6f3371b4854a26403e282d1ce773dbdc6c4465&smart=true&quality=75&width=1280&height=720"
+  },
+  {
+   "titulo": "Prosperidad Social en Sucre alerta sobre 4 modalidades de estafa y suplantación",
+   "url": "https://www.elheraldo.co/colombia/2026/11/27/prosperidad-social-en-sucre-alerta-sobre-4-modalidades-de-estafa-y-suplantacion/",
+   "fuente": "El Heraldo",
+   "fecha": "2026-11-27T08:55:00.000Z",
+   "imagen": "https://www.elheraldo.co/resizer/v2/LXAKNSZMJNHL3JL655465ZJQN4.jpeg?smart=true&auth=6dc44a19bd85b5f38942676c94bc81e7d0ca3e4fe388c60e3852d47115ddc88f&width=1200&height=675"
+  },
+  {
+   "titulo": "Prosperidad Social alerta por cuatro modalidades de estafa y suplantación en el Atlántico",
+   "url": "https://caracol.com.co/2026/11/27/prosperidad-social-alerta-por-cuatro-modalidades-de-estafa-y-suplantacion-en-el-atlantico/",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-27T03:54:00.000Z",
+   "imagen": "https://caracol.com.co/resizer/v2/R7LFBBI22JA3JF7XZJEIAO26V4.jpeg?auth=c0861698ed1f9b1037e4b3c572a72991b66e1728f5f06c5be8cfcea97d60dd0b&quality=70&width=1200&height=675&smart=true"
+  },
+  {
+   "titulo": "Superfinanciera unifica protocolo contra la suplantación de identidad",
+   "url": "https://www.ambitojuridico.com/noticias/comercial/superfinanciera-unifica-protocolo-contra-la-suplantacion-de-identidad",
+   "fuente": "Ámbito Jurídico",
+   "fecha": "2026-11-25T04:16:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Proyecto de ley busca frenar estafas y suplantaciones en redes sociales en Colombia",
+   "url": "https://caracol.com.co/2026/11/25/proyecto-de-ley-busca-frenar-estafas-y-suplantaciones-en-redes-sociales-en-colombia/",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-24T12:38:00.000Z",
+   "imagen": "https://caracol.com.co/resizer/v2/XRVJOP6XVVBFXOT27OLY2JJKXU.jpg?auth=85701b5271191752290cf878459ca6b93a9f3007665acb0cfc290c2f2889e9d9&quality=70&width=1200&height=675&smart=true"
+  },
+  {
+   "titulo": "Usurpación de identidad en Canarias: 6 detenidos por estafa",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tM1hjWWU4WlgxaXBwZHNMVFltQ2stYUJCdDc1MHVJdmVGdGM3WW52QlFXbWItOTVGbF92QUJKaVlHNnhDYjhIOGZPZ2tpNUpET2JvZ1pKcG16YjY4RW1zWjlpMkh1REhLSlFlN3BHVVk5SGQ4THU0dzAtU24?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Canarias en Pleno",
+   "fecha": "2026-11-22T11:01:36.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Ya no es obligatorio enviar selfie y cédula para pedir crédito en Colombia: así funciona nueva ley de suplantación",
+   "url": "https://www.msn.com/es-co/noticias/otras/ya-no-es-obligatorio-enviar-selfie-y-c%C3%A9dula-para-pedir-cr%C3%A9dito-en-colombia-as%C3%AD-funciona-nueva-ley-de-suplantaci%C3%B3n/ar-AA2hY1Mr",
+   "fuente": "Portafolio on MSN",
+   "fecha": "2026-11-22T06:05:44.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Así protege la nueva ley a víctimas de suplantación de identidad",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUVRoMS1YNlg1NkNuUVJjalBxYzZXM3RFendqanBqYVBOYVpYUkNqdDFib3FxOGNTT19ONUdRaThKTm05ZEk1UFBRS2gyVWRGSmVDY3p1MlQ3V2hhalE3Rmp5SWprOXplY0xCby10dVIwWmx2bXFUeXRReGRVWnVBdE5kaXZkVjdLU2RyM1FwV05CSlJCaWxJ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Olfato",
+   "fecha": "2026-11-20T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Bancos y operadores deberán reforzar protección contra la suplantación",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOTFp4MzgwSjRtcHZIZkxoOTZ5NDZPSTNwaDVIeFBOOUFiLWUydU1SSDRieEJpVnhta2ZGSmNXRzdYaUN5YkJlRW5nbEFYaGtCRGk5OTV0UURBM2pqTmg2NUVpTjRzYi1FRDlwcnMzOWR0WVo3WFZhVXVHMEczdGlaeThsQXpYY050SllneHFNRnRXajQtZi12X1plOWZuQU10QnZoWU5qYlU3TENMQ3E2VV81Z2tZMFdTYXEtQnBOZFJLVUJpUUlRbEs1aXU3Zjh2aE53QlZiWG5LMGdydEM3bWQwR3V0cXJKS2N6aWR0MEhyZkJsRGhzYUlfMG9tZm1qVDh2RmVIb21BVjhUalFqVDdFZENoVGd2LURuaEVGTVVycGtDT21hdE1iMUFyU2syeU1nLWItMEhQOUFtZGfSAb4CQVVfeXFMTkZiYUJ2Tm9zS3BodXZOa0JIOVNyYjVpTXVhT3l6bkdLMjVIOHg5eGw0a0pyWkNOTHBmN3EyT2FtUXhKM3ZDSG5Mbm8xRHIxcEJjSzFYbkhCNTZ5NW5MVUtBS09mdzdmcWpsQTV6NVhyYWs5U1ZmaTRaUk54SzYwQWJmUmNnNk5KMGVBNmx0elVNOG53d1hEa01paDdjY2FxSHk4VjZPTld3bklESnZFTG1tdnVfbGRWRmVqSzNlUkRxc0pMSlpQdGxRY1otSGJzRkpabGczanRfaW1JR2hUa1lGLTFiUDVWUDVSZUVaeEV6LTRQWDRDVUZRajMxZk1PMWVqWmNLLVdwekNqdGgtb3VNYnE3RHZVeVhCcUduT3V4N1ZDeVVGdGVNY1M1a0xuT0pUdEQxSTlCVFZsSURR?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "LaRepublica.co",
+   "fecha": "2026-11-16T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Desde el 19 de noviembre, las víctimas de suplantación podrán frenar el cobro de créditos que nunca pidieron",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeGZfSnV4UDJmRkM4MHVPQWNIT2dtNE5pa1ppVEpJR04wYXU0Z2ZodkNvR1pIYjlUclZCbHhEUlgwak9HZXZsSWk5ZXh3TFdSVmpiS0N4SzZ3WkRZc2dqdVpSS0lsa1RHaUw2d3B4OXRSOHRCeW1uOWZLRDVvNEIydFhnQVY2cW5zbW02eG5DUUZWUm9KWTZDZEJQajkwZEt6ZFh6TEgyQ20zbEs4eGZJUmlXVFZGeGlzSlUtdjFjNVloRUh0OTktOWMwdmYyd3NwWkxLREkxLXIzVkZBbGZoalBOdFdwUdIB6wFBVV95cUxNYlFBcGJDR3pLRkxqSEFFUmZZM1BabnY4dlh2bm1MaF9kWUZXVHIxaWVCVkcyZk1QMHVqSGZ6c1ZyRnRkMlg3bVNiQ1hqa1hCWW0ySVBXX2VIRGJ2OXd1aExXQ3J3WWRicEFuVGlCUUlzMFJRMXk4cU9sR2Y2bEozQzlnQUY3NWdOelFTV2FpcFg0QUl2YTl3bnhzMFE2VUg3R3NMcHE2LTdjSEhXU0JWS1V5WEhiU0dTRnJHZlk0aDRSUk5Vc1phZ2lpNUkyNnJIaTR5cndSUE1kLWpRMDI1WHNqY1Z0aVRBeGJn?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-11-14T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "¡Le robaron la identidad! ‘El Costeño’ descubre que compraron dos autos a su nombre y lo dejaron en buró de crédito",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQVUtMTg3T1VWUzM2TF9vamUtMVV4LXBGaUhpYV9ZdHZRWEs3bjZuLUlOajdTR2FpUzl4OUZEdmxYbzlpdEN0bFdzQlZBYlI2UXZESFhId2R2X0JNOF9SYXQxMUR1NTBYQjhjc0RpYmJYQ3NDSUdQYzBRVG9PRjJrbk1vVGZxSEF4R21VRmY2ZzhFamZySlJqczdDYXRIRlA5dV90bWZUaFRmTDVWc0FxUktfZVFNODNVR0NqWXNySmhsanRqeVBXd3l4X2lRampsT0I4X0Vvaw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Cafe Negro Portal",
+   "fecha": "2026-11-13T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Condusef alerta suplantación de 15 instituciones financieras: cómo protegerte del fraude",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMXp5NnR1UDlxZzNfNlBHLUFwMmpLcVZhUVZBMktkMTVrRkJfY01hSEstRElYdmRDZnZvWnYweWlEZHBSZlVtTmotbmdnSW1IVVZ5U1FIRV9YMThPcDBFN21KTG9xcmY2c0dnQjB5TktGR2laYnkwSmllRmZxY2tIT0VVdmZkMUxaY3dnb29Hek9SbDFocnkzMEh0ZkFUT2ZVR1B4aWhINUFVR1FPSzFSR0cwS2ZoWl9WSC13S1lnSjZvbm5vVmdHbnl5bEw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Criterio Hidalgo",
+   "fecha": "2026-11-12T09:51:11.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Celulares, paquetes de telecomunicaciones y suplantación de identidad, las principales reclamaciones ante la SIC",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZmNQcm13dDk1SXdFdGktay16RE9wektQRXpkYVBGV2xkWkdBOTQ3bjg4RV81UW92ZWtuRFNpeFd2bTMxdHpxalQtN3FCcW56bTFxbVlZNFVMSjhIYjdLZ2tJYmJLcGlkMHMyUWx6X1pYWFV1SVd5ZEFIV3JyZ1UteUh6Y0VVRDJEOFJLX0c2Nm5PVllsa29mMDl5QTdYWWZsVmhWVVBBUGc2SG84TEEtSGlmNkVXNGk3UTRsakFSMmZlZVJzRnJGbGI5Qng0eXhVR2w1dmhZTVBCSDRfWURsbkVYTEd4V21ETk5Md0VfQ0p1UQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Forbes Colombia",
+   "fecha": "2026-11-10T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "BCI denuncia masivo fraude con tarjetas Lider y robo de identidades",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sd1I3aHBEbmd5MkZmMUZRX0tJbmp3QzFBdWt2SHZtZnI3U1dHTGV1VzFmZ2l5YmhlQ3VWaFhyaG9qeWdHeHNJU1dIRmZuQVFhZ0Q2Q1UxOWE5dw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "https://roadshow.cl/",
+   "fecha": "2026-11-10T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Colombia | Delincuentes usan Inteligencia Artificial para crear identidades falsas: Incode advierte sobre los riesgos",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSHFpamxtZ1psR0dNa1BNaG1vRmFYMmN5SV9jY1R0UVB1MUFIcTV4bnpTbnRUdlpVb1hhemRBei1Od2s5M0xpcnF4TnZHbnVocndGenBXaU9HRW9qaGxyTmdTSTA2TzFaQ3JNTHpUdlhweS1wSF9USno0ejJHNzRnN2NCcDVPbEF4cjRtUlBJSG5BaHhrTGlvMnRoV3B4M1QwS1VLd19oWFdOcjFIelVtVXg1NV80OGNDVFgyZlhWTEZVdng4cFZBNjlsamNKazZJ?oc=5",
+   "fuente": "DPL News",
+   "fecha": "2026-11-09T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Qué es vishing y por qué provocó que el 71% de los colombianos tuviera intentos de fraude mediante suplantación",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZFk1akNCWV9LUzhCS1ZNTWQ5NzdSV0lmLTZrRjR2LU5XYlZOdDhwZURlOHpONVgtaXVOMFRMaXZFUDlTTjYyS0Q0RWZnN2h5d3Z6NU1nNzl0SkRmUUNPYWlqY0Z2aUNlVklyZXhQazhaVWNlYjY0dDdmYlY1R3hob3VYZng4NzNHc3diTTFPZ285MTViZHAzWVZ1eUNzQ1BqY2Y3NGdnY2VSVHM2N0laZ0w0c0doOUtuOFZHZ2ZDTFRlUzRIOEdNcXAtODJ1QmcwcnNEc01iSktLUVNkTjhtdkFVQk5zdWvSAYICQVVfeXFMT2ROZlptaU5JcjFQekE2bWsxeDhYTDVCUlZSS3RVT04xbk56X2RLcU9pYUkwYm8tcWVRTmZZbWRCbTRmdWVBU1dMRXAwcHU4VDBLYmRObWM2dlNyQ0xIWmFyZDBYU3VxaXN6cnF1U0VNbWRIWUhzTFN2WjRIbTY1eVVWcXZaam40ZVVGUmFhbERCRTlzRkNJT0hhWUNpMlNhanM2dF9KS1pxZXF1d0g0UUhoQVVvd2Y4U05zakZSY2NUYmxuQlhBaGtWNVZqbV9jbGhLTmg3cWNsOEVEVW1LSWluU29oZTBrQ09tYld0dlJZX2NiVnpxclNIUXdxVThqZGNR?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-11-06T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Delincuentes usan inteligencia artificial para crear identidades falsas, riesgos para Colombia",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOUJjcmt2SXkxU0twbjM1RlMtTDR3RnBTSmhFc0dJYk1SWDBYTkZqNUlOVEZFN1gxVnRORDVYMThVQU5iUG1aTy0td2YzeXhMbGpUN09MQ2JfTGdnTkQ1bnFJYkRtbC1hNEhJbzRTcVd2eldGUUpfWG9lWUs0MjZVVzFkaUowN1g5bERiU3RBdUF1d015NU9jVDNaZ0JvM1AwcUFSV1N6ajRQRUo4MmR1NHBlM0ZUYXlQa05ReGdmeEpvVGJ1U2gyWS1Oakd6LWc?oc=5",
+   "fuente": "Ecos del Combeima",
+   "fecha": "2026-11-06T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "IA facilita fraudes en Colombia: delincuentes crean identidades falsas para engañar a los bancos",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2N5ZERVQmh0M3locFQ3VGQ1X0JuQzVJNURDTDVpN08zd29uWXVvdFV5cDdVSXU3QUdBYXNCTjV4RU5sV1lHVko4SE1aU0x0TEE0UF9fNnVfLWtJWHBLaWpZQWI2eTctMUF1SEVWMTZlbmZoR1BEbHEwbEpfYTFTeEdZTUNBNGo0TXBLTFJFR2pxSzAwaGh5UDlHdnJObmZVQ0pzTXdSTXFYNk83a3fSAbMBQVVfeXFMT0VtcHlxV2ZydXpTZll6OEE5STJLS29rMjZkN0V0SWNZeG5QeE5YZ250NkJNazhBcGROYktCQzh1aHlDYmFLTGNHMGpBQnRqdmg2aUkxMXpQUTlQQ01DaWJFRW8wcE5wdzdlSE9wNDM3TUF3NXRydmFuUVFiVldQVGtWYUN6TWZBOXhlY2NUZjZ1MDFTRW5qUFgxenNMbVlFV1lldnRGdXl1M1dRZEdCY3V4QVk?oc=5",
+   "fuente": "Pulzo",
+   "fecha": "2026-11-04T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Gobierno alerta a usuarios por posible suplantación de identidad de cuatro financieras",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWEpfLXFjaGFNVEdURFJjeDdYSElXS1FsdGI1N0JoRGpGQ3FqbUpZNS1CMDVQam5CTVl6WS00aGN4ckhVV1pJblNUUDU2Uzc4bnJqcEhLMFFacEdlX2tETlQwYUhEckp2cC1FblZ2S1ZJd3gwNFY4dV9fMHJhOUM2S2s2NWZid3pPS21lYVF0YVM0aE42eEFDWU5TV1hPNlIwdDlQb0MzS2E4aFBxNXdWQTFZU3RPWHVNV056SzlZdVZqd0ptdm96VVRaLVNtWUpuZXRn0gHuAUFVX3lxTE5iSXRQSDNJS25WTFRxN1ZZLUp1T05PUURnOUptRTZiRkc0VndEd3NDU1VQMVJGOVMwSnNIalBPZFRTVURzbGVScUFXZzhnQXplU3JrRGRqbmV5UkJBaHNXT0ZpUkljSnFDVGNoU1BVY29uTWpUbE05RnNvOWIxdWthSGh4aGpSUTBjYU5MdHkwX1FpYkhrc2VzWUhQVDBoT0V1WlIycW5NTmdFYU5UYmpPZkNMOE9qcHRwd1h0OF85S2swYkI4SV9qVFRvS2ZENjdTUTVFQzhWVGg2Y19oNHhteXBZajN0YzNMSEwxMHc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Cronista",
+   "fecha": "2026-10-31T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "¡Le cobran dos autos que nunca compró! El Costeño denuncia robo de identidad en Veracruz | VIDEO",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMjhaSnBkZDVqQzllVUFqemgwOENyT2dEYkszeDBJN01wU29ObUFkbkJwb3luTU5oTEhLa2RTUTdoVzlKZFRBZlE0aWNycjlVYXpsVEhQS3RuMmdPZnlGbkRpcGlIVmtGNWY2S2pDMC1qWFA1Z2NIaE1vM0U0OHl3QWVEa1IzSTRBdUdOTGZ6RUZjQ1J0a2wtNk9UT09oYUJyXzM0S0pjd1BJVFVxNG4yTmdmRWZUcTZEOXlnZjViTVFpQi15ekg3LTQ0S2pCNHlMR25IN3V3WDd0MUlHMVU5eG9lSktBUdIB6wFBVV95cUxNLWFJWFRhdlJtb25MTWU5OTJZSGRzZUxfSTRtTjF3d0RJMVl0cUNnWlpiMlE4Zk1JMVpMMUVva05YdU9xcW51WU9scXJMQkpvTkhTcGprQTFhUUdVT1lNQkJRZnoyT200SzhuZG9LR0Rzc1QtT1lHUkF6SUdPbTNPcjVIYVdQUjc3WEM5Z2RqdE5yRXdCeUR0UzI0V3pkQjYwTHBhYWlFRVh3YzJ6WTY5SVBDZDBEQWRidGlIREdiWjhlUWNsX2stYzUwVEVxSXhVaWRzQWQwbXlub1dOa0FnNGlUaHdXeGIxQWh3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Imagen del Golfo",
+   "fecha": "2026-10-31T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Robaron Identidad de Empresas y Ofrecían Celulares a Crédito: Condusef Alerta por Fraude",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcTFjODkwWk9rbmNUX3hFTjBxU3Z5Y2d1WTNwR2xQU3QxcnBHdFZFemZFQm5IREpjMlhkWWt1Y2Vibi16elhIVWlaR1lNYm5pdW4wMXAybkFralBzS2FIWkhuRTBCRVZ4MGRhWTN5WFVIZnZoemh0dnBfWmFjbHk1OWwxUEg0Z25rSXVRMXVJbFFKV0xOWGxQMUtMdmo4NUlXQVRoX010SjJoRFBLemRmczNkV1E3Rl9WazFuRkhR?oc=5",
+   "fuente": "N+",
+   "fecha": "2026-10-29T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Alerta por suplantación en Colombia: ¿Qué hacer ante un fraude identidad?",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTQ5OVNJdmhLQngwOUZYVlVDeElrVmxTc3NiaUh1X3ltN2xkVl9qS2x2S3ZuRUJSV256dWk4bF9FdE4zZHVnWXNkMEdtRndpOUpMMDZyOWppLWZTRVNYYjBVTU54bHc1bHYySG13dE9YWDdoQ0lsRFhqRDlWci1ReVZ1QThlSktxaGhaeC1FR09tMXZ5S2lTTg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Minuto60",
+   "fecha": "2026-10-15T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Condusef alerta de 9 financieras suplantadas: cómo evitar fraudes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOelQ4X2VUTXBjSjRXMk1ZaFFFYjJCRXAwbWlsemJvUUJkdFFvQU5mRTAzNF9ELW4yUjFEVEppanh5bzhxQVM4TDBTTTBSVFFfRWhLUFNTN3ZfYWNnckF4YXVkaGdVZngzempzVDg3RUtQbzBOUEsyakRkV193RVhxN0hEMVhkUGpVWnRnOXBPcTZ2dl9la2R2RUY5VWtJMDAyVkHSAaoBQVVfeXFMUEVqcjhNNXhITEJSbnRFNkI0MndIcy1qUGt6R2xicDlUUURPOEV5WngxczJJMXlwSlJIRXAtbmtwb3dfemRNN0tWeVJycU1Za3lGaWNBNXFaN1JjUDZJajRkMFhVcU53QTladnlNNzdfbzdLUzdxd05NU3NYdHA5aW5DZ2QzLWFFaVZWa09lbzQ1ZlVuTmxDcXNPeWZaZVMzb2xrdGZKeS1PX3c?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "La Verdad Noticias",
+   "fecha": "2026-10-14T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Shadow Parasite: fraude digital suplanta 47 marcas en Colombia",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3ZjYmNFNkhfNVBHU1NuMjJlaTlxR2t1OFYwTTdUd3F2RmlPVEdreVNQRTZKTGlUeFNacGNuN2dqSC0xZldsQmhWWkNkWDRJajJMeTNJT3FMRGRuZmplZU9YYkxKVE5BeGN4dEh0eDhpejgtOW5SVE1uYmZfT2FWMWw4dksxRTBkbUxtTQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Impacto TIC",
+   "fecha": "2026-10-14T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Ojo con los mensajes spam que buscan robar datos: están suplantando al Banco de Bogotá y Seguros Bolívar; este es el código desde donde los envían",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTTZ0NTUwQzB5ZXA3Z0FxOU9KX29KRXJaWVQ2RkZvY3Jtanktc2dJX1luUTgtbnp5UkZZVktZQmlsRFpEck5VdS1LaVo3cDBnM2Z0a3VsUk1vb183aFAzMG1PMmFLYkYybFljN0p6S2dHWUg1RjJFMzhsbnh2ZDQyY2NsQVRNVktSWlZ2aTVqSHVveG9tYnNLOHlXVjNoSU9FaGpxdlF2V3JvUVBKc0RuVEVoM2FwUW1UVjd2LUgxYU1VSTJYTXBFNDFHWFhWNGh3UWl6RnJObHdNeDREYTV3LU9VdGUtNDJmX25HbFE0WWM5OTZjcm84OXBITUNXc25JdGw5UGtYQWV4Um9LN1Z3RVhfSljSAZoCQVVfeXFMUERMX2RaNUQ0TjdOcUZPMjBEZjlZcFhhY1hUZldBM3lvaDFjWWFDc085WnljSnJLUHF1OUNiZ3paY1lzczBYNXBRb2lfSG9qb1BpNXZma3A4S3BEOHdaN0ZHdmxpRlZxWjd2SFhoWmdwdWpHdTVFcnNQWGFhSXNMdXNwajEyblN2NnpLSllwTVdwV2dKMkNGRXJxV0h4WDlPTzY3eEEtVVQxM2NPRUlBdW10ZWpuUGx1QnpvN093anhnY2lmUkI4QzRyUF9GcVozOXVFaWpXTGFLVG1kbWZaeUdhMXlXUU80TE1oOUU5R2xoTlJ4ejVRNzJ6d3JwMDFOeXEzOUQ1NVU0ejNqbmNpcVhxTjVrYXVMcV9R?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Tiempo",
+   "fecha": "2026-10-12T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Meta reveló las estafas más comunes en internet: desde falsas inversiones hasta suplantaciones",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPempGeUtNZm4yQ3NaSUdvOFphdGxNenJaTThCMW8zMG9tSVJTcTlNYVhwcDlrc2xkSV9MUmdDRGxSa2ZNcjFGSE9YS21oaVhtUWZYX0kzT3BTeTRoamI3SDJxemstMFJXVlhUT3RRVXo4dFlLMXpIQl91c2hPOHJHUHpYSFlhazlwVDdwSHJDT0dhd2ZZRVdWVXczNVhEaVZYelRpQUtmekRTbUY4UGQ1ZFlOdXdpSFVKUzlBNWdydEdRTzhXeEo3NlpEam5SYUlt0gHrAUFVX3lxTE1GbXZZRzg3T2N0UGJ4WmpzN01QbE5mZTBZVmV0LTRUMklOdlJieDBHUUxIMHNVcmxTQVgyQWJnVFJiczE1dmtHRmI1aF84WlB2REo4d1JoQkpOdEkzU0hhbnlfaUM4d0xlSVo1Ympya0ZkWWE5QWY3ME9RM2dwLWtjVVFkSGZ1RUlnQ0JiUU1PSzRKc3lwS1JZQ1d3azhGOFRBaENRWGZleHluX2FhdndXdF9EQlpUb0RMWHM1N3dGMHZYQ01WS2V5SGVXVU9UaHd6ZUZxeXAzOXJTQzBVckpQbGVIVjFQbWJxRlU?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-10-06T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Fiscalía investiga a empleado bancario y dos personas más en Valledupar por presunto fraude con suplantación de clientes",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORENVd0lzVXFkUkdJQXJlVnlYemEwWEpHbVlsR3IyR3N4MTFpb3pNVzAxRmdkMGJnbkpBWXZuZVFDWjBWUWRrNnZ6STQ3LXlqX3ZpandHT0lSRC1PTVRPbDVJRy1LSjk5ZHdjTVoxaVd4NmFjM05aLWd5NGVud09SNkpmUklEdW9ScnR6alJhS2ZuMHFNZGZQdU9qZWg3aUhnYU83dWVyVDJsWXZaMFV5RkRmY0wtcHJPRHl3bW1IRFNkTFpNeWhSTEhLMWdlSU1VZ1dmQ9IB2gFBVV95cUxQRUJJWmRLSHlzdEYyNGp4eXNVSnRqN0k4MC1CZUtmVVoyeEYwUUJNVmVVYUdhb3ZxcE1KTEJrdXJjU2Q5NHBFa245SXY4RXlmV2Iwc0d0RDQ3c3pPWXJVUUlvNnBuT2cza1FuMXUyUGhSUmRQUXVwTExsN3cyTEJwX3FjY2VSMHBIeUJaOTJ2aEg1d1c4ZWt1UHdzbnd4NUI3NWsyMEsyUWdfUGdsS09xSDBIUWtubmlUTElzNFEzbTU0a0pPZHVtTmk2bXM1ekpCTUx6bnoteXZNZw?oc=5",
+   "fuente": "Pulzo",
+   "fecha": "2026-09-30T07:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Fraude millonario en banco: empleado aprovechó su acceso para suplantar clientes",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUtUODRDdGlMS2dEQXZDd0prNDdmd0NTY2ZXVDNFUm1IdmZnQ2ZHTGEzaERmSEFPcTJkZ3FXNFhOcW16MmZqd2pKSmhKUUxMTnFxSlJKNVBGd2pDRkJZMzl0R01wRmF1WXk1Tk1feWxSeGYtdFRXVEx0cG1rYTlJWnVrM3B4NkdySUx6RkkwZnZubTlQYktqemlyMmozOUxzVGNyMm1KeXo5bE5NT2ZPaUZYeFVHcUVHUFpOR2dR?oc=5",
+   "fuente": "Agencia de Periodismo Investigativo",
+   "fecha": "2026-09-30T07:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Fraude con IA pone a prueba la identidad digital en Colombia, ¿cómo comprobar quién está detrás de una pantalla?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1BTbDRQTDNzc0gtajQ2R0Q0TjZ3VERiYmlFWGFNbVRrTGhuYjdZT3U1b2hPUjd0dVdKWHE3d2xNaWJVSzBxd2tEU0ZZQ0JmdjlzREJsT0pDdXpmSnFQT1d6NTlSSTQ4OEoxTGZpaGxJUGNZVVRjVjVFRzdIYUtZaw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Impacto TIC",
+   "fecha": "2026-09-24T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "ANÁLISIS: Impacto de la sentencia de la Corte Constitucional en la Ley contra la Suplantación",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNVVHeV9mMDlpUEZYemJONzNkb0UtQTRKRm1pY3Y4TEg2REZhMWxUMngxMjVWVzU5RmRkQVljbmxwWVczOXh6aW92cDZWYm1JYmJsclF3MWZsR0lGVTlwTnBjejI5N0o0T1hGV21zbWMwX2tmVEhidExqU21XZzBwUmdoaGFZY3NoSC1OLUZuX3BpZTZVVkwxU1d5bXhWXzZ0SFlOMUoxYmhnTXNDLXVCZ012V0JobkRBUG9pQUctQ0NkeWpiQ2pPMQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Ámbito Jurídico",
+   "fecha": "2026-09-23T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Colombia discute una nueva arquitectura de identidad digital ante los riesgos de suplantación",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOanBvbkVTSUFnYXBfaVpnb3hPdnM0dTNZWXpJRi1uSFRTZWJzcV84MnVsRnpibU4xZTVxQ0w4a0RLREZfczM0aklQZ2R6amVlMzlSUTlaSmZZYmtSX1pIV2RUV1BtSHVZMW9CMkpQQTFuc2pWM0ZsUFhhT0UwMms4eVZ6d0VXMF9kTEMwSFpzYUJUdnVSbEJMNkJNLXZiU3NtZHNiMUZuQ0pUeWNfZWd1Q3R4d19yQUtRc28ycDdzNzF1bDIzN2IwdVJGRTVTUHfSAdwBQVVfeXFMTW4yQ1FYUHpubWpIRjZvTEQ5Mm5xenJjLWdMZTJpNjQ5cG96WXdwTDhBZzNYa0R2Y1BTckpKNUJWUGdWcldHY2VEcHdybkZtaFFfZUp3UDZrNm5EVHlQQjJVbHB2Q092WGRuMEJUYWxJQkZXWlRqS29nekl1OWlXVnowRko0R0FUS2NScVFnWXRKdVJzdzlsZzVqc25QVzUwRFNFclF4SjNYQ25fN1drMVh0UjVfMzVMUmR2ZmozUjdzMDl3RFJRT05hOU5zV1g1bm14aHQtZkR5QVZyTg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Blu Radio",
+   "fecha": "2026-09-21T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Nueva estafa en la modalidad de suplantación de identidad",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTnAzSEdyTllaU1E4THViYUZvWkRCWTVobzVqRlVEZHlvN0ZNbG1KbGJ0QmszanVJVmNFSVVjbjJMczdNOWN0RmJMNTRkeTBrV1VtQUpOYy0xZmlqLUppWWpXYnpmWWRPeUE0cll5NTJGQ0xFd3JWaXhVNzA1dEdKWS1PeDhWVzFKRGx0clFJSDgzLWVoNnNaQk5yNTZGeGpURzVuS2lMZVZDQQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "GUB.UY",
+   "fecha": "2026-09-17T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Cómo proteger tu buró de crédito y salvarte de fraudes por suplantación de identidad",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVDlOSXVUS0c3c283cWNaTnlaajBySFV6dl9XSGVUakpRWm84MU5NTzY3Rmt3aE4ydFRhQUVjUDdaNS1Scy1aNWVmRDRrUWxqa2tXSTB3QTNHTUJOVUZlVXo4aTIwRk9ZajRUbElnUFczRzJaampTckJNVnFpdlJ5Qjd5U1o5QUYteGVVY1lGaG1oU3dxbW8yNkttSlpjVXotbThxbkpFNVVmdTFiQ3owVzV5VlBOUjZiR196aVcwd21adks3WVlPRTYtZEprZ9IB0wFBVV95cUxQSjdqbF9BNy0wazlvdnVHRE1TWnVidURzRFJXalBLc3ZLa1BaVU51Qnd3d2NMbjEwRmhRLU5mRzVQWUF0Sng4dzVDT0s5ZHN2WGFyVGpKVHlkS0swdC1ZZGx5b1JLbDhSTHlkb0xfU3BzQVI5LVp5eEpac2pzQ1QtWDVvX0pDcXZ6TUMwLVBEa2dSUlN2QnNwRzVHV3BLd1FlU3kxVnFDQzNhc2xIdW1GVkE3TGZQVEZpd2JQTTByLTVfS21MM1ZVeFBZaktYaVpMQXdB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Economista",
+   "fecha": "2026-09-15T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Cómo proteger tu cuenta bancaria de estafas y suplantación de identidad",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMU9JRy1heTltU3c1SzJQbmx6OEZjRmdGVEN1cmVNeUlZNnMyODRPSVhRbVBDNWVYaTU1ajNkcG9iampsdjNrWkRrYk5RQm5wN2NtSkpXc1JTM2VUdk13NmxOVnRBeGxzb0JDcmkzYU0xenFQWFF0ZjhyZ2UwZnNqcWNDNU1NM2dmZ0Q5UVp6LWlSVjBvUUFlbnBIWU1sSjTSAaQBQVVfeXFMT29TSGdrTDhIMC15ZVN3VVNHVHBkeDZDRDdlb3haR1lCcmJjczhZLUhDbVpBNGJMN2ZuRWJ4Z1paYnc2SDkwc3pRMU5CVzlYcnRoZVh1aTN3bDRmZ0NGbTlEbGtQUFhneGoxTV9xT29kX1VtZ1J6QTlRSDhGVG81MFlHVlRBYnFXdGxvTm1TQUo5QXEyckFYaWxUOU1tWTd5TzNEa20?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "MUNDIARIO",
+   "fecha": "2026-09-14T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "SIC abre consulta pública para definir lineamientos de validación de identidad y protección de datos en Colombia",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdjI5WGNmVFZMYUwtLTctS2t0YlhLYUNZSUxnRVE4elRFdjlrdklCc0J1aTlhdFphSU9JVkZFRmRZX3RJdlY3dVV6ZmJJbWQzcnBxOTlIQW5BMHBSV2ZnZTg1RmZ1MThuS3dvbFB0WWpEVnlNaGNuaXJBN0hKZXA3TkgxYmNvX2FFd1lGdXJGeWs1cmhXblRqeU1QWTNrbWJxZkRGenVzeC1VbEoyaDZqSVNCclp4Xy1vQ2lFTXpESnZhdk0tUWd3ZTdfUFItX19RcmfSAdcBQVVfeXFMUFJNZXNMOVpkODRkVnozTmRnSE9yQmwzVy1CZVVrYVJETEUzRjhVdUtXY3ljMTRIdUJMWHBRX0tmWlczeTVKaXpsdjF4WXpmeDV6bVh6Z3VuVXV4MkI0RXJZUWtnOHlyWWxXamFodVpFOURCakoyeXp0TjVUeWdVMURUQWtLSjZ2RmhOZU5NNVZ4S2J3V1lYM0FvcURrdWo2UUFIMU9Uc1FRSW5Vb3ZJZjN1SXRIZ3ljMnZoeFJGZ04zRFg1ekxCa0U3Y01na09laEdHU2Q1aDQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Pulzo",
+   "fecha": "2026-09-10T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Cámara de Diputados analiza 4 iniciativas para frenar fraudes con IA y otros delitos digitales como robo de identidad",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOd0gwNXA3X2dJNzZWT0JldGFwYmZrbl96azBQY1ZCZVI2SThEVW5vWmp1bFZ5RnRfS19GVDkzaXFySWhiS3BLQXJRaHRlNDFodnhOYURoSjVZYmZZcnRfR1N4a181enp2ekF6QmhIaDdKS25BN19ZVGFCR2hBNy1wSEZkbU54dWplOE0xQ19sZnVKOWJMOXNqUGV3S004bzQxMTJrMzV5NjdkUHpCUTltTEJ3ZHNsTkJkRzhuV2VxQWs0MDB4WUxQVFVYVVBERk05Q2Q1cFZoUk12RENINXNNcHFOV1JUS29oenctSWhOUkFXa1dLX3dKN1pvYXVhTXZKQk9yaXRDMEjSAY4CQVVfeXFMT2hzZktSTzRBNVpDSHByd2FpNzRlWThUWTFNOGV6blhFR3FxaEF0bDEyZndNVkdVeFJBT2NRTjByMXVmeE9NY09zQWViTVlxamx3cnZjel93M1I0VFUxcHM4NVdDRTBhZE5tS0paN3hrWFMxSTMyYmI2anprNmpiZ3RuWVlmWXlvdGhoWHhDZ2NoUW1EM3MtbHFTZThUZzZrNjNWQlI5dEdtZW9jUFdja1hyQXZGUU55bjBRMTdCYXFBQVVoVnFTc3VYbXYzVkF1aDN1eHVDMUVYN0JsX0tPLWlBNUFVb1ZhUW1QcXB3dzFUeF83dVhfOThJaVQ2blI0Qzh3dUtoSGVGWGJRbEhR?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Reporte Indigo",
+   "fecha": "2026-08-28T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Fraude y estafa bancaria en el Eje Cafetero: un caldense sigue en juicio por suplantación a 200 personas",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWtJeDBYaC1OaG9Ld3U4cENpRFBEb1JONG9yNElwVjZORFFPTTRSSV82aHd1SHYwLUN1RWVHVUhIcWFLbUVlTjVLQkV0NVNmdVpIRk1IbHZQZlRVSkUxWG9Ecmw5SU82QmtVMDZ0TkFQXy01YmVwNlQ0SDQ0WmZyUS1hZzc4N0VrQXdycFd5S3BaQ0d1b1IxN0pmTHgwb3J4VExJb1FTRTZ6TlBOQnlWcXhOdFJzQ1UxcFdFVm53?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "La Patria",
+   "fecha": "2026-08-27T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Identidades sintéticas y técnicas de fatiga: contraseñas ya no frenan el fraude digital y bancos en Perú encienden las alertas",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb3U1c2JCNFQ5MkYzVzRLSVVNd2dPdzlaY2p6dTlyYlFxeHhvVFhUZlU2WHNjOEFCQmZVWVFqTk9EaTBNcEx2NDhmVERuSWY4ZTVaNGpHVGRrOHhyZ0R3U0tLMmRGREw5cDlicDhsX2xoSk4wWTBqeC15MjlXUjgtanFsSUx1SUJtLXV6bHRHQ2hqNmJ3dHJnNDVkTDFjUzN3WWFFbUtlOUJGX29mcFM0V2tJSk5GMlA4NWtwMUdwazRXZjZzakVWdFVfczJzV2VMVE9hOUItUVVHNlcyZ3NOMzlfNEIzaDBQamlVWjdXanluUlVoR0Y3LS130gGUAkFVX3lxTE5pdlNIaHhXa2QzaE5HUTJzN0ZhbFJnUHZ1d1pvalVmbkV0bjVySFVPOFd1NE1OSDFkTzd4VXRLWFBXNERNc0N0aTUydmJpeThQVkt4R0dCNEtvS1FPZjZFamprZVozTnZMZjdVM21JZC1Gb3VuZGJQWU51cmVFNWNPZ0ljRDlUMzN0V2pyMk5oRHVkb2ViVnhqNGxmd3dPdjkxV20wbms5WWJsMnNaSWpjalkybTg2eS1qM2ZBUGstTFJzeXJ5SDc4ZnViZFpPZjJfYTN0eUdCMFhuT2tNRElENG1QM3JEclE2V1RxMmxOUGt3MF9kSkJmQzE4Vm1pZnp1b3NSX0xfZGZjaUl4ZTVlemRwRQ?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-08-26T07:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "La Guardia Civil desmantela una red de suplantación de identidad ligada a las apuestas con 37 víctimas",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNemdYUldpc0VrX2VadHhNOXB1THc1X1BtTGxnY1RRVFdtTFNzOGh2azhpOE9WN2RVRDhWcGpLX2xxT29mRUxzU1FiNWlvQWZyUDJVcHNRZmhKX0RuQzJnRXBaek9lMjRJZEs5V3QzRWRhOE9TdlQ2MFM0aHJVMkFNZDFtd0EtQTVqa3JfMHJjaXgtcHQxc0pPV3gxUWtHUlZCdUR1LURDNnlyYXNMNm9GSWE2SERwZnhYZHBRRWh1TmVibENNRVpvSTdIekVEZkJXaDlybHdVZWE1WnNPRmF6d05iaTV6NHF6SWtmVHRCcU1Za1ZuNk1QMUJka9IBjwJBVV95cUxNYmlQbW04dEZBRHVvRnJBMWhXZmpuaFlhcklyTkVvMWJDT1U2V0t1SHVmdmlEZTZZakJGN2ZkMVo2RzdqSnQ4aDgwdEgyVm5qTjN6Uy1WZ3lEV2FRd1B1eUNyNlBXZjZiemMxbWhQZFI5a3VLVDN6QUQxWm45NHJzR05nVXVaUzFiVk01cGZXclVzclI0VEs4Nk9lTElMR05fVlR0Vlh1ZHRPUnRNZU9rNHlObV83bDByS2R5UXZRQXdfNmhQYjdibjBWZUNKaWViUGcza3VqVVliRldvUXRIcGxPMUgzRWN5MlJad29QLS1FQThOUHVTZ1IwY2lXQUVYSW44NUtZRjl0bUtYUmpr?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Cadena SER",
+   "fecha": "2026-08-24T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Chaco promulgó una ley contra deepfakes y suplantación digital: qué cambia",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1lEenhmZ1owVlVCLWJTYmxLUVR3Mnc5N3plUW9sd2RFOE1iVUp2OVhENjlmSl9FdjVlaVZxdTRtX0V5eFBVZWM5cTN0U2czdHQtZEhWckZXX2NnLW4taVd6VHZSLXZqOFZvYzBpTW5RX085V0llQ1V1MFM4MThwM05EQmhJTzBpUHNNXzBxMmIyeUtId3oyUVI4cnFvME85R2pLOGprRnhsaS1LT1FPZ2tJbFM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "www.libertaddigital.com.ar",
+   "fecha": "2026-08-24T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Ciberdelitos con inteligencia artificial: Suplantación de voz y comprobantes falsos, el nuevo riesgo en Yape y WhatsApp",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcmFBeU9EazhOU1dvc3FDNG5XREc2czlZeDJiM3h5djBZZ1dCWVRNRGRsRVpOZTJ5RGFQMDVlbWs0NDF1RUZwcUxJN00tdWMwSE9YaFpwRk56X0xuVlB4SEpXeXZyejlDZWthelBTUEthRy1ZdnVVcmk2MU1UdHh1N1hmMDRBb3ZRcTI2eVNYWDBpMTFYczZ0ZHZ1YnhrNkViWUdmd1JWR0hTNExWcGpvYlAyZjR0cm4yb2xvckxqOVktZkk4U1NCcUk2ci1FOXBLZG5NV1VnZWtBWXB2RDZaTmRVdkVlSUZpX0xCaUhRVdIBigJBVV95cUxQVFdaOTRuU0ZHemdwSExNVUVUTXdJM3RaYk5IRWk2S1ZyS3lyOHdnZFIyZ29EclhVVTFQT1dtbXhiOTB0X1l2RDI1Y0ZHcDhYaWFDYU1Ddkl2RVl1UVhEbDh0cFhFRV9zTE1DYUd5cXdPVjcwMUloVDFWR2F6QTlwRVB5ZGlqdzAzZDkyNUdNWmU5WjV6d0tlTE92Z2FVdmI3ZVNUOHc5WjZnQlpJeVk3YUhTUDQ4dVlURzg3ckU2NFhBM3hzTUZLUWg3LVdYODU1WjdUSloxYzZSQllGSjJXdzdzVGV2V2VBQlI0TVVRMERyd1VBVUNyVFJpX2sxdFAxXzhHenl2WDJvZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Infobae",
+   "fecha": "2026-08-19T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "#Noti90 El Centro Cibernético Policial lanzó una alerta ante posibles casos de fraude y suplantación que estarían aprovechando la emergencia provocada por el terremoto del 10 de agosto en Colombia para solicitar donaciones de manera fraudulenta. Según la advertencia de las autoridades, los delincuentes informáticos podrían hacerse pasar por entidades, organismos o personas públicas para contactar a ciudadanos y pedir dinero, bienes o servicios destinados supuestamente a las comunidades afectadas por el sismo. Estas solicitudes podrían circular a través de redes sociales, correos electrónicos y mensajes de texto. Por lo que la Policía recomendó no realizar ningún aporte sin comprobar previamente el origen de la información. El Centro Cibernético Policial pidió a los ciudadanos verificar directamente cualquier campaña de donación. Para ello, recomendó ingresar a los sitios web oficiales de las entidades, comprobar cuidadosamente que los enlaces sean correctos o acudir directamente a l",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaXVrWHVuOENLOHlsSHJvQzhZV2hJVjFoUGRfd182X2Y0WUVySGRZQnpma1hrTEJHdkJxZHBpZzBUcXhLbGJqRjI2Q3dFanI3NjduSXlyUjdhenlrTTRsOWQzRDU1MTRYQ1FyeWdlS211TVI2UnA4bnBhU0hQUXRZR0pFd01SZ2N4TjdsZXc5WGRTQ01lZ2NVa2VyUDA5dEhmOHdhQ2hVUHZta0F6SWU4NWZiYUdtQktlckZvMEt3U0wzeWtzVmNHQWxXUF8wNnhzcG1fa3pwdHREU3E0MzRzaUVha0ZuX3dabndOSmZpaEd5dw?oc=5",
+   "fuente": "Facebook",
+   "fecha": "2026-08-19T07:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Senasir investiga unos 11 casos sospechosos de suplantación de identidad en el cobro de renta",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRnpoQ1MwUjR4cnVGdmtCQmxnNG5zdGp3clozQm1qN3VkSEJtaUc0dXVlazRLN0ZXNHZFcnFvc2FWNEJld2pSWnQ3aU5hSk9kR3Vwb0wtTGo0c1VKVGh4VWdUU3ZQbHk1cHFaWGMzd2tDeENWRGw2WExjYmhSaU5qaVRRc3BrZ1pfTFFhUTFtV1JFSWt5RUdJc3dZY0pyN1h1OFdkMGJHUnJ0Wkd0S2QxRTVpZHNSb2NjLWZuYzVDVFNuUEg0Znlqak84WC1oNFhxbElGRmNUU0M?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Red Uno",
+   "fecha": "2026-08-13T07:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "¿Qué hacer si le suplantan la identidad? Así lo protege la nueva Ley 2573 de 2026 en Colombia",
+   "url": "https://www.noticiasrcn.com/economia/ley-2573-2026-suplantacion-identidad-colombia-1047821",
+   "fuente": "Noticias",
+   "fecha": "2026-08-05T21:38:00.000Z",
+   "imagen": "https://imagenes.noticiasrcn.com/cms/2026/08/06163606/suplantacion-ia.webp?w=1280"
+  },
+  {
+   "titulo": "¿Lo suplantaron y sacaron un crédito a su nombre? Esta es la ley que le evita pagar esa deuda",
+   "url": "https://www.elcolombiano.com/negocios/ley-2573-2026-suplantacion-identidad-creditos-deudas-colombia-KG38948103",
+   "fuente": "El Colombiano",
+   "fecha": "2026-07-17T03:50:00.000Z",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/1200x675/0c0/0d0/none/11101/MQUF/lavado-dinero-influencer_51146909_20260717104911.png"
+  },
+  {
+   "titulo": "Nueva ley frena los reportes en Datacrédito por suplantación de identidad: así funciona",
+   "url": "https://www.vanguardia.com/colombia/2026/05/26/nueva-ley-frena-los-reportes-en-datacredito-por-suplantacion-de-identidad-asi-funciona/",
+   "fuente": "Vanguardia",
+   "fecha": "2026-05-26T15:13:00.000Z",
+   "imagen": "https://www.vanguardia.com/resizer/v2/3ZMKYIAHQVE5VNKBB7XPQU4SDA.jpg?auth=c86e5ecbb7448a904f87e42208e47b3e4e96debca75f83cd91a9c928cd5e6d1b&smart=true&width=1200&height=630&quality=70"
+  },
+  {
+   "titulo": "Corte pone freno a reportes negativos en centrales de riesgo por suplantación (sentencia C-413 de 2025)",
+   "url": "https://www.valoraanalitik.com/corte-pone-freno-a-reportes-negativos-en-centrales-de-riesgo-beneficio-a-ciudadanos-eliminara-la-deuda/",
+   "fuente": "Valora Analitik",
+   "fecha": "2025-10-22T12:00:00.000Z",
+   "imagen": "https://www.valoraanalitik.com/wp-content/uploads/2025/10/Corte-da-nueva-orden-para-eliminar-a-personas-suplantadas-de-centrales-de-riesgo.jpg"
+  }
  ]
 }

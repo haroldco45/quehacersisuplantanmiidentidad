@@ -1,1 +1,50 @@
-[]
+[
+ {
+  "archivo": "img/tarjetas.jpg",
+  "slot": "tarjetas",
+  "titulo": "File:Close-up of a woman looking at a credit card while working on her laptop.jpg",
+  "autor": "Shixart1985",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg"
+ },
+ {
+  "archivo": "img/celular.jpg",
+  "slot": "celular",
+  "titulo": "File:Black smartphone in hand (Unsplash).jpg",
+  "autor": "Dennis Cortés cortes",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+ },
+ {
+  "archivo": "img/banco.jpg",
+  "slot": "banco",
+  "titulo": "File:Banco de Bogotá costado sur.JPG",
+  "autor": "Felipe Restrepo Acosta",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Banco_de_Bogot%C3%A1_costado_sur.JPG"
+ },
+ {
+  "archivo": "img/teclado.jpg",
+  "slot": "teclado",
+  "titulo": "File:Backlit keyboard.jpg",
+  "autor": "Colin",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
+ },
+ {
+  "archivo": "img/firma.jpg",
+  "slot": "firma",
+  "titulo": "File:Legal Contract & Signature - Warm Tones.jpg",
+  "autor": "Blogtrepreneur",
+  "licencia": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg"
+ },
+ {
+  "archivo": "img/ciudad.jpg",
+  "slot": "ciudad",
+  "titulo": "File:Skyline downtown Bogota.jpg",
+  "autor": "Tijs Zwinkels",
+  "licencia": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Skyline_downtown_Bogota.jpg"
+ }
+]
