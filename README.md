@@ -1,9 +1,11 @@
-# ¿Qué hacer si suplantan mi identidad?
+# ¿Qué hacer si suplantan mi identidad? · Ley 2573 al Día
 
 **Biblioteca Legal Colombiana — Volumen: Suplantación de identidad**
 Desarrollada por **Vibras Positivas HM** — Derechos de Autor Reservados
 
-App web (PWA) de una sola página que explica, en lenguaje claro, qué debe hacer una persona en Colombia cuando alguien usa su nombre, su cédula o sus datos sin autorización.
+App ciudadana (PWA) para víctimas de suplantación de identidad en Colombia, actualizada con la **Ley Estatutaria 2573 de 2026** (vigente desde el 19 de noviembre de 2026) y la **sentencia C-413 de 2025**. Nació del titular viral «Bancos ya suspenden cobro de cuotas y eliminan reporte de DataCrédito…» (RED+ Noticias, 9 dic 2026), que exagera el alcance de la ley.
+
+URL de Netlify: **https://quehacersisuplantanmiidentidad.netlify.app/**
 
 ---
 
@@ -11,72 +13,51 @@ App web (PWA) de una sola página que explica, en lenguaje claro, qué debe hace
 
 | Sección | Contenido |
 |---|---|
-| **Qué hacer** | Los 5 pasos de la víctima, con checklist y barra de avance guardada en `localStorage` |
-| **Dónde denunciar** | Fiscalía, Policía – CAI Virtual, SIC, Registraduría y centrales de riesgo, con el canal de cada una |
-| **Penas** | Arts. 296, 287, 291, 246 y 453 del Código Penal + delitos informáticos (Ley 1273 de 2009) |
-| **Multas** | Calculadora de SMMLV a pesos con el valor 2026 y atajos de 100 / 200 / 1.000 / 1.500 SMMLV |
-| **Mi relato** | Formulario que arma un relato de hechos listo para copiar o enviar por WhatsApp |
+| **Hoy** | Noticias del día; se actualiza cada vez que se entra, con búsqueda en vivo al abrir y botón **Actualizar** |
+| **Lo que circula** | El titular viral con su veredicto: *a medias* |
+| **¿Le aplica?** | Tres preguntas que dicen si la Ley 2573 cubre el caso y qué ruta seguir |
+| **Verdad o mito** | Nueve afirmaciones contrastadas con el texto de la ley |
+| **Plazos** | Calculadora de días hábiles (con festivos de Colombia) desde la fecha del reclamo: 10, 15, 20 y 23 días |
+| **La ley** | Artículos 1 a 13 explicados, con los condicionados por la Corte |
+| **Línea de tiempo** | De 2022 al titular viral |
+| **Guía** | Los 6 pasos con avance guardado, dónde acudir, penas, multas en SMMLV 2026 y relato para la denuncia (lo de la versión de septiembre, actualizado) |
+| **Videos** | Videos reales de YouTube que trae el robot |
+| **Derecho de petición** | Un solo correo a la entidad que abrió el producto, DataCrédito, TransUnion y la Superfinanciera (copia). La SIC ya no recibe por correo: va el enlace a su formulario |
+| **Inglés** | Botón ES / EN |
 
----
+## Robot (GitHub Actions, cada 30 minutos)
 
-## Datos legales verificados (septiembre de 2026)
+`.github/workflows/robot.yml` ejecuta:
 
-- **SMMLV 2026: $1.750.905** — Decreto 1469 de 2025, vigente desde el 1 de enero de 2026.
-- **1.500 SMMLV (tope multa estafa, art. 246) = $2.626.357.500.**
-- Las penas de prisión incluyen el aumento del **art. 14 de la Ley 890 de 2004**.
-- **Art. 296 (falsedad personal): solo multa**, sin pena de prisión, siempre que la conducta no constituya otro delito.
+- `scripts/fotos.mjs` → fotos reales de Wikimedia Commons (tarjetas, celular, banco, teclado, firma, Bogotá) con créditos en `img/creditos.json`, y la imagen de vista previa `portada.jpg` (1200×630) que sale al compartir el enlace.
+- `scripts/robot.mjs` → noticias de Google News y Bing con su foto real (`data/noticias.json`).
+- `scripts/videos.mjs` → videos de YouTube (`data/videos.json`).
 
-> ⚠️ Al cambiar el SMMLV (enero de cada año) hay que actualizar la constante `SMMLV` en el `<script>` y el texto de la carátula y el pie de la calculadora.
+**Ahorro de créditos de Netlify:** los commits del robot llevan `[skip netlify]` y la app lee el JSON y las fotos directo de `raw.githubusercontent.com`, con respaldo a la copia local.
 
----
+## Datos legales verificados (diciembre de 2026)
+
+- Ley Estatutaria 2573 del 19 de mayo de 2026, Diario Oficial 53.496; rige desde el 19 de noviembre de 2026 (art. 13).
+- Plazos: respuesta 10 días hábiles (art. 5 num. 4); cotejo y corrección del dato 10 + 10 días hábiles (art. 7 num. 7); petición 15 días hábiles prorrogables 8, con silencio positivo (art. 7 num. 8); denuncia de la víctima 20 días hábiles (art. 8).
+- SMMLV 2026: $1.750.905 (Decreto 1469 de 2025).
+- El correo contactenos@sic.gov.co ya no está disponible; la SIC recibe por su formulario PQRSDF.
+
+> Al cambiar el salario mínimo (enero) actualice `SMMLV` en `app.js` y los textos `ca_nota`.
 
 ## Archivos
 
 ```
-index.html      → la app completa (HTML + CSS + JS en un solo archivo)
-manifest.json   → manifiesto PWA
-README.md       → este archivo
+index.html · styles.css · app.js     → la app
+sw.js · manifest.json · icon-*.png    → PWA
+netlify.toml                          → sitio estático
+scripts/*.mjs · .github/workflows/    → robot
+data/ · img/ · portada.jpg            → lo que escribe el robot
 ```
 
-Pendientes de subir junto al proyecto:
+## Privacidad (Ley 1581 de 2012)
 
-- `og-image.jpg` — **1200×630 px**, URL absoluta ya declarada en las meta tags
-- `icon-192.png`, `icon-512.png`, `icon-512-maskable.png`
-
----
-
-## Despliegue
-
-**GitHub Pages:** subir los archivos a la raíz del repo → Settings → Pages → rama `main` / carpeta `/root`.
-
-**Hostinger / dominio propio:** cargar en `public_html/apps/suplantacion-identidad/`.
-
-Si la ruta final cambia, actualizar `og:url`, `og:image` y `twitter:image` en el `<head>` para que la vista previa de WhatsApp y redes funcione.
-
-**Nota:** siguiendo la regla del proyecto, esta app **no incluye chat de IA** (CORS bloqueado en GitHub Pages para apps de leyes colombianas).
-
----
-
-## Privacidad — Habeas Data (Ley 1581 de 2012)
-
-- Ningún dato sale del dispositivo: todo se guarda en `localStorage` bajo la clave `vphm_suplantacion_v1`.
-- El documento de identidad se **enmascara por defecto** en el texto generado (interruptor visible para el usuario).
-- Botón «Borrar datos» que elimina el almacenamiento local con confirmación previa.
-- Aviso de tratamiento de datos visible en el formulario.
-
----
-
-## Aspectos técnicos
-
-- Sin dependencias ni frameworks. Tipografías: Zilla Slab + Source Sans 3 (Google Fonts).
-- Pestañas accesibles con `role="tab"` / `aria-selected`, foco visible y `prefers-reduced-motion` respetado.
-- Responsive desde 320 px.
-- Paleta: papel de seguridad `#E7EDE6`, tinta `#14261F`, sello `#A5202B`, oficial `#1B4F8C`, oro `#9A7420`.
-
----
+Nada sale del celular: el relato y el avance se guardan en `localStorage` (`vphm_suplantacion_v1`). El derecho de petición se envía desde el correo de la persona.
 
 ## Aviso
 
-Contenido informativo con fines educativos. No sustituye la asesoría de un abogado ni constituye consulta jurídica.
-
-Fuente del contenido base: infografía de La República (Sondeo LR). Normativa verificada contra el Código Penal colombiano y el decreto de salario mínimo vigente.
+Contenido informativo con fines educativos. No sustituye la asesoría de un abogado.

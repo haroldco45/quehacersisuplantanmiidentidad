@@ -1,34 +1,19 @@
 {
-  "name": "¿Qué hacer si suplantan mi identidad? · Biblioteca Legal Colombiana",
+  "name": "¿Qué hacer si suplantan mi identidad? · Ley 2573 al Día",
   "short_name": "Suplantación",
-  "description": "Guía legal colombiana: dónde denunciar, los 5 pasos de la víctima, las penas del Código Penal y una calculadora de multas en SMMLV 2026.",
+  "description": "Ley 2573 de 2026: si le sacaron un crédito o una línea a su nombre, vea si le aplica, cuente sus plazos y envíe el derecho de petición a todas las entidades. Noticias cada 30 minutos.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#E7EDE6",
-  "theme_color": "#14261F",
+  "background_color": "#0f1f19",
+  "theme_color": "#0f1f19",
   "lang": "es-CO",
   "dir": "ltr",
-  "categories": ["education", "government", "utilities"],
+  "categories": ["education", "government", "finance"],
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512-maskable.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
