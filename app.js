@@ -319,7 +319,7 @@ const fotosBase = () => ['tarjetas', 'celular', 'banco', 'teclado', 'firma', 'ci
 /* ---------- Búsqueda en vivo (Google News + Bing por proxies) ---------- */
 const SUPL = /suplant|falsedad personal|robo de identidad|identidad|2573|c-413/i;
 const TEMA = /banc|cr[eé]dit|datacr|riesgo|cobr|report|deud|financ|fraud|estaf|ley|celular|operador|superintend|\bsic\b|corte|v[ií]ctima/i;
-const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|cdmx|\binapi\b|\bine\b/i;
+const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|cdmx|\binapi\b|\bine\b|diputad|canari|fashion.?s park|the clinic|carabiner|\bpdi\b|\brut\b/i;
 const PROXIES = [
   u => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
   u => `https://corsproxy.io/?url=${encodeURIComponent(u)}`,

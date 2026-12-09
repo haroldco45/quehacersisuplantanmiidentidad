@@ -26,7 +26,7 @@ const CONSULTAS = [
 
 const SUPL = /suplant|falsedad personal|robo de identidad|2573|c-413|identidad/i;
 const TEMA = /banc|cr[eé]dit|datacr|riesgo|cobr|report|deud|financ|fraud|estaf|ley|celular|operador|superintend|\bsic\b|corte|v[ií]ctima/i;
-const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|cdmx|\binapi\b|\bine\b|\bcurp\b/i;
+const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|cdmx|\binapi\b|\bine\b|\bcurp\b|diputad|canari|fashion.?s park|the clinic|carabiner|\bpdi\b|\brut\b/i;
 const relevante = (t, f = '') => SUPL.test(t) && TEMA.test(t) && !FUERA.test(t + ' ' + f);
 
 function limpiar(t = '') {
