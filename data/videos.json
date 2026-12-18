@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T18:27:23.405Z",
+ "actualizado": "2026-12-18T22:29:29.352Z",
  "items": [
   {
    "publicado": "2026-12-18T06:45:12.924Z",
@@ -54,6 +54,15 @@
    "hace": "hace 8 días",
    "duracion": "1:54",
    "visto": "2026-12-13T06:30:37.578Z"
+  },
+  {
+   "publicado": "2026-12-04T22:29:21.929Z",
+   "id": "Q8-jc2B4S0Y",
+   "titulo": "¿Cuánto dura un reporte en Datacrédito o Buró? (si pagas y si NO pagas)",
+   "canal": "Finanzas Sin Enredos",
+   "hace": "hace 2 sem.",
+   "duracion": "5:35",
+   "visto": "2026-12-18T22:29:29.352Z"
   },
   {
    "publicado": "2026-12-03T11:08:12.850Z",
@@ -261,15 +270,6 @@
    "hace": "hace 2 m",
    "duracion": "8:00",
    "visto": "2026-12-16T03:47:36.836Z"
-  },
-  {
-   "publicado": "2026-10-10T11:08:12.850Z",
-   "id": "DLs_fTjN5ls",
-   "titulo": "Suplantación de identidad y la deuda que podría aparecer a su nombre | Lo Sé Todo",
-   "canal": "Lo Sé Todo Colombia",
-   "hace": "hace 2 m",
-   "duracion": "8:00",
-   "visto": "2026-12-09T11:08:14.122Z"
   }
  ]
 }
