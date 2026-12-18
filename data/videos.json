@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:19:54.496Z",
+ "actualizado": "2026-12-18T01:02:03.913Z",
  "items": [
   {
    "publicado": "2026-12-15T03:47:35.265Z",
@@ -117,6 +117,24 @@
    "hace": "hace 3 sem.",
    "duracion": "39:00",
    "visto": "2026-12-14T10:17:14.323Z"
+  },
+  {
+   "publicado": "2026-11-18T01:01:56.020Z",
+   "id": "cttucJHHktY",
+   "titulo": "Ley 2573",
+   "canal": "Miguel Espitia",
+   "hace": "hace 1 m",
+   "duracion": "3:05",
+   "visto": "2026-12-18T01:01:56.697Z"
+  },
+  {
+   "publicado": "2026-11-18T01:01:56.020Z",
+   "id": "1e4hwYuTcH8",
+   "titulo": "Ley 2573  Escudo Legal",
+   "canal": "DIANA ANDREA GARCIA CAPERA",
+   "hace": "hace 1 m",
+   "duracion": "2:59",
+   "visto": "2026-12-18T01:01:56.697Z"
   },
   {
    "publicado": "2026-11-17T21:19:46.721Z",
@@ -252,24 +270,6 @@
    "hace": "hace 2 m",
    "duracion": "8:54",
    "visto": "2026-12-09T11:08:20.117Z"
-  },
-  {
-   "publicado": "2026-09-18T10:37:45.262Z",
-   "id": "QTopX_yJTM0",
-   "titulo": "Responsabilidad de los bancos cuando realizan suplantación de identidad",
-   "canal": "Felipe Cardozo Abogado",
-   "hace": "hace 3 m",
-   "duracion": "1:01",
-   "visto": "2026-12-17T10:37:47.049Z"
-  },
-  {
-   "publicado": "2026-09-18T03:19:36.790Z",
-   "id": "uiklhn-UvmU",
-   "titulo": "Así suplantan tu identidad para cometer fraude | Reporte Indigo",
-   "canal": "Reporte Indigo",
-   "hace": "hace 3 m",
-   "duracion": "18:01",
-   "visto": "2026-12-17T03:19:39.384Z"
   }
  ]
 }
