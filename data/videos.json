@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T21:39:38.062Z",
+ "actualizado": "2026-12-24T01:59:23.056Z",
  "items": [
   {
    "publicado": "2026-12-21T02:44:01.829Z",
@@ -173,6 +173,15 @@
    "visto": "2026-12-16T03:47:36.835Z"
   },
   {
+   "publicado": "2026-11-24T01:59:16.262Z",
+   "id": "cttucJHHktY",
+   "titulo": "Ley 2573",
+   "canal": "Miguel Espitia",
+   "hace": "hace 1 m",
+   "duracion": "3:05",
+   "visto": "2026-12-24T01:59:16.883Z"
+  },
+  {
    "publicado": "2026-11-23T10:17:08.828Z",
    "id": "xryWPH45sFI",
    "titulo": "¿Reportado en Datacrédito? Cuánto dura de verdad (y cuándo es ilegal)",
@@ -261,15 +270,6 @@
    "hace": "hace 1 m",
    "duracion": "1:58",
    "visto": "2026-12-21T09:47:22.421Z"
-  },
-  {
-   "publicado": "2026-11-20T11:14:26.868Z",
-   "id": "9_zar46-lWo",
-   "titulo": "¿Por cuánto tiempo lo persigue un reporte en Datacrédito? Por esta razón debe evitarlo a toda costa",
-   "canal": "Alerta",
-   "hace": "hace 1 m",
-   "duracion": "6:06",
-   "visto": "2026-12-20T11:14:34.205Z"
   }
  ]
 }
