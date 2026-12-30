@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T08:00:32.139Z",
+ "actualizado": "2026-12-30T16:17:11.564Z",
  "items": [
   {
    "titulo": "Víctima de suplantación de identidad - EL INFORMADOR",
@@ -8,6 +8,13 @@
    "fecha": "2026-12-30T05:00:00.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Los avisos falsos de la DGT tras el ciberataque: SMS que suplantan a Tráfico para cobrar multas que no existen",
+   "url": "https://www.motor16.com/las-ultimas-noticias/avisos-falsos-dgt-multas/",
+   "fuente": "Motor16",
+   "fecha": "2026-12-30T02:30:00.000Z",
+   "imagen": "https://static.motor16.com/wp-content/uploads/2026/12/ciberataque-dgt-citas-etiquetas-transfer-portada.jpg"
   },
   {
    "titulo": "Víctima de suplantación de identidad",
