@@ -1,6 +1,24 @@
 {
- "actualizado": "2027-01-02T03:32:55.898Z",
+ "actualizado": "2027-01-02T10:55:03.190Z",
  "items": [
+  {
+   "publicado": "2027-01-02T10:54:56.520Z",
+   "id": "ulWjNoyuZoU",
+   "titulo": "DATACRÉDITO TE MUESTRA UNA OFERTA DE PAGO: NO ES UN REPORTE",
+   "canal": "GUERRERO ABOGADOS",
+   "hace": "hace 9 h",
+   "duracion": "12:50",
+   "visto": "2027-01-02T10:55:03.190Z"
+  },
+  {
+   "publicado": "2027-01-01T10:54:56.520Z",
+   "id": "esblyoWxszA",
+   "titulo": "Adiós fraude por suplantación Ley 2573 de 2026",
+   "canal": "NINI JOHANNA BARON BARRA",
+   "hace": "hace 1 día",
+   "duracion": "1:43",
+   "visto": "2027-01-02T10:54:57.091Z"
+  },
   {
    "publicado": "2026-12-31T18:53:36.343Z",
    "id": "JSbpVdp-VxA",
@@ -252,24 +270,6 @@
    "hace": "hace 1 m",
    "duracion": "3:28",
    "visto": "2027-01-01T00:48:52.782Z"
-  },
-  {
-   "publicado": "2026-12-02T00:48:52.163Z",
-   "id": "8Qpjq6qOtBk",
-   "titulo": "Impacto Ley 2573 de 2026",
-   "canal": "Yalixa MUTIS",
-   "hace": "hace 1 m",
-   "duracion": "2:41",
-   "visto": "2027-01-01T00:48:52.782Z"
-  },
-  {
-   "publicado": "2026-12-01T18:53:36.343Z",
-   "id": "4f9A_wD-8V4",
-   "titulo": "Reportado en Datacrédito: lo que la ley no le deja hacer al banco",
-   "canal": "La Fe Explicada",
-   "hace": "hace 1 m",
-   "duracion": "8:36",
-   "visto": "2026-12-31T18:53:43.752Z"
   }
  ]
 }
